@@ -1,11 +1,10 @@
-# Welcome to the Case-Se-Java-MeFit wiki!
+# Build & Deploy new PostgreSQL database
 
 ### Table of Contents
 1. [Build Docker Images](#build-docker-images)
 2. [Deploy to Heroku](#deploy-to-heroku)
    1. [Prerequisites](#prerequisites)
    2. [Setup](#setup)
-3. []()
 
 ## Build Docker Images
 
