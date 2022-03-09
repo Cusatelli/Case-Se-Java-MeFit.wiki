@@ -23,28 +23,28 @@ Short description about a token.
 ### 📬 Requests
 How to make requests to the API.
 
-#### Find
+#### 🔍 Find
 ```java
 public void findById(Long id) {
     // TODO: Find user by ID code goes here
 }
 ```
 
-#### Create
+#### 🔨 Create
 ```java
 public User create(User user) {
     // TODO: Create user code goes here
 }
 ```
 
-#### Update
+#### 🩹 Update
 ```java
 public void update(Long id, User user) {
     // TODO: Update user code goes here
 }
 ```
 
-#### Remove
+#### ⚠️ Remove
 ```java
 public void remove(Long id) {
     // TODO: Remove user code goes here
