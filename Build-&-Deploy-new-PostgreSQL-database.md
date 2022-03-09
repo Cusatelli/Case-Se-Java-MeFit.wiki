@@ -1,15 +1,5 @@
-# Build & Deploy new PostgreSQL database
-
-### Table of Contents
-1. [Build Docker Images](#build-docker-images)
-2. [Deploy to Heroku](#deploy-to-heroku)
-   1. [Prerequisites](#prerequisites)
-   2. [Setup](#setup)
-
-## Build Docker Images
-
-## Deploy to Heroku
-### Prerequisites
+# Deploy to Heroku
+## Prerequisites
 * Download [Docker Desktop](https://www.docker.com/products/docker-desktop).
 * Get the [Official Postgres Docker Image | 14-alpine](https://hub.docker.com/_/postgres).
   * See the [setup](#setup) section for a detailed installation guide.
@@ -20,11 +10,11 @@
 * Gradle  
   Maven works too, but this setup will be using Gradle for demonstration purposes.
 
-### Setup
+## Setup
 There are multiple steps required to deploy a Postgres database to Heroku using Docker & JPA Databases.  
 The simplest way this far is to first get the [official Docker Image for Postgres | 14-alpine](https://hub.docker.com/_/postgres).
 
-#### PostgreSQL & Docker
+### PostgreSQL & Docker
 1. Open Command Prompt (Windows) & run:
    ```
    docker run -d --name MyPostgresName -e POSTGRES_PASSWORD=MyDatabasePassword -e POSTGRES_DB=MyDatabaseName -p 5432:5432 postgres:14-alpine
@@ -209,7 +199,7 @@ The simplest way this far is to first get the [official Docker Image for Postgre
    ```
 10. Now all of our data is linked and Heroku can interpret our Docker Image containing our PostgreSQL database correctly.
 
-#### Heroku
+### Heroku
 Now that we have setup all our data to be interpreted by Heroku correctly we need to actually create a Heroku App and tell it the information it needs to access the database.
 
 1. Starting with logging in and creating a Heroku App
