@@ -226,13 +226,13 @@ Now that we have setup all our data to be interpreted by Heroku correctly we nee
 
    4. When Heroku is done & you have built your Gradle you can push your Docker Container to the web app.
    ```bash
-   heroku container:push web
+   heroku container:push <your-name-here> web
    ```
    This will take some time, so make sure you have something tasty ☕ to drink while waiting...
 
    5. Lastly you can run to "publish" your database to the web!
    ```bash
-   heroku container:release web
+   heroku container:release <your-name-here> web
    ```
    
    6. To see your magnificent database type in the Command Prompt
