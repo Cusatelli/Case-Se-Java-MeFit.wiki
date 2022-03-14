@@ -109,7 +109,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 + Use an authentication tokens to send/retrieve data to the API.
 ```
 
-#### DOC-04: Design Document
+#### DOC-04: Requirements Specification
 ```json
 -
 ```
