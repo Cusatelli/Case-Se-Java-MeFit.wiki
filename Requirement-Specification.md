@@ -65,6 +65,8 @@ In this section, we initialize the requirements, requirement identifier and type
 | DOC-01: User Manual | Candidates should submit a user manual containing instructions for how to perform each action within the system with accompanying screenshots. | Non-Functional |
 | DOC-02: API Documentation | Candidates should submit a detailed listing of each API endpoint they create with the following information:<ol><li>Endpoint method.</li><li>Endpoint path.</li><li>Required and accepted headers.</li><li>Accepted parameters</li><li>Expected changes to the data.</li><li>Possible responses and their meanings.</li><li>Possible error cases with explanations.</li></ol> | Non-Functional |
 | DOC-03: README.md | Candidates should provide a README file with the following information:<ol><li>A name for the project</li><li>A list of team members and project participants</li><li>Detailed installation instructions to run the service from scratch.</li></ol>The previously mentioned API documentation MAY also be included in the README as opposed to being a separate document.<br/><br/>The user manual MAY NOT be included as part of the README and must be a separate document. | Non-Functional |
+| DOC-04: Requirements Specification | Candidates should provide a document specifying all the requirements needed to fulfill [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product).<br/><br/>Analyzition of requirements and adjustments made.<br/><br/>As well as use/test-cases for the critical points in the project. | Non-Functional |
+| DOC-05: Design Document | Candidates should provide a document describing the design process of the: <ul><li>Requirement specifications<li></li>Requirements<li></li>Issues<li></li>Performance<li></li>Component Implementation</li></ol> | Non-Functional |
 
 ### Other / Miscellaneous Requirements
 | Identifier | Requirement | Type |
@@ -87,6 +89,12 @@ What KeyCloak  handles for us:
 * This endpoint should also be subject to a rate limiting policy where if authentication is attempted too many times (unsuccessfully) then requests from the corresponding address should be temporarily ignored.
 * Adjustable threshold for rate limiting.
 
+#### DOC-04: Requirements Specification
+There is not an official requirement specification document requirement because we have received this resource as course-material. However, this means we do not have the correct document to add our analysis & changes of the requirements.
+
+#### DOC-05: Design Document
+Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specification) there is a need for Design Documentation explaining certain decisions made along the way of the case study.
+
 ### Changes to Requirements
 #### API-02: Login
 ```json
@@ -100,6 +108,32 @@ What KeyCloak  handles for us:
 + Implement KeyCloak into back-end and front-end of application.  
 + Use an authentication tokens to send/retrieve data to the API.
 ```
+
+#### DOC-04: Design Document
+```json
+-
+```
+```markdown
++  Candidates should provide a document specifying all the requirements needed to fulfill MVP.
+
+   Analyzition of requirements and adjustments made.
+   As well as use/test-cases for the critical points in the project.
+```
+
+#### DOC-05: Design Document
+```json
+-
+```
+```markdown
++ Candidates should provide a document describing the design process of the:
++ • Requirement specifications
++ • Requirements
++ • Issues
++ • Performance
++ • Component Implementation
+```
+
+### Changes to Requirements
 
 ## Final Requirements
 | Identifier | Requirement | Type |
