@@ -199,25 +199,3 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | DOC-03: README.md | ⚡ | [#15](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/15) |
 | DOC-04: Requirements Specification | ⚡ | [#64](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/64) |
 | DOC-05: Design Document | ❌ |  |
-
-## Use Cases
-### UC-DOC-01: Getting Started
-### UC-FE-01: Login
-
-## Test Cases
-### Overview
-### Functional
-#### TC-FE-01: SignUp
-#### TC-FE-02: Login
-### Non-Functional
-#### TC-BE-01: Database
-
-## Performance Requirements
-### Activity Diagram
-
-## Model UML Requirements
-### Class Diagrams
-#### CD-FE-01: Login
-
-## State/Activity Diagrams
-### SAD-BE-01: Authentication
