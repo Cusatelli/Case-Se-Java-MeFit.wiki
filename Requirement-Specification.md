@@ -65,8 +65,8 @@ In this section, we initialize the requirements, requirement identifier and type
 | DOC-01: User Manual | Candidates should submit a user manual containing instructions for how to perform each action within the system with accompanying screenshots. | Non-Functional |
 | DOC-02: API Documentation | Candidates should submit a detailed listing of each API endpoint they create with the following information:<ol><li>Endpoint method.</li><li>Endpoint path.</li><li>Required and accepted headers.</li><li>Accepted parameters</li><li>Expected changes to the data.</li><li>Possible responses and their meanings.</li><li>Possible error cases with explanations.</li></ol> | Non-Functional |
 | DOC-03: README.md | Candidates should provide a README file with the following information:<ol><li>A name for the project</li><li>A list of team members and project participants</li><li>Detailed installation instructions to run the service from scratch.</li></ol>The previously mentioned API documentation MAY also be included in the README as opposed to being a separate document.<br/><br/>The user manual MAY NOT be included as part of the README and must be a separate document. | Non-Functional |
-| DOC-04: Requirements Specification | Candidates should provide a document specifying all the requirements needed to fulfill [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product).<br/><br/>Analyzition of requirements and adjustments made.<br/><br/>As well as use/test-cases for the critical points in the project. | Non-Functional |
-| DOC-05: Design Document | Candidates should provide a document describing the design process of the: <ul><li>Requirement specifications<li></li>Requirements<li></li>Issues<li></li>Performance<li></li>Component Implementation</li></ol> | Non-Functional |
+| DOC-04: Requirements Specification |||
+| DOC-05: Design Document |||
 
 ### Other / Miscellaneous Requirements
 | Identifier | Requirement | Type |
@@ -133,12 +133,17 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 + • Component Implementation
 ```
 
-### Changes to Requirements
-
 ## Final Requirements
+### Final Login Requirements
 | Identifier | Requirement | Type |
 | :--------- | :---------- | :--- |
 | API-02: Login | Implement KeyCloak into back-end and front-end of application.<ul><li>Use an authentication tokens to send/retrieve data to the API.</li></ul> | Functional |
+
+### Final Documentation Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| DOC-04: Requirements Specification | Candidates should provide a document specifying all the requirements needed to fulfill [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product).<br/><br/>Analyzition of requirements and adjustments made.<br/><br/>As well as use/test-cases for the critical points in the project. | Non-Functional |
+| DOC-05: Design Document | Candidates should provide a document describing the design process of the: <ul><li>Requirement specifications<li></li>Requirements<li></li>Issues<li></li>Performance<li></li>Component Implementation</li></ol> | Non-Functional |
 
 ## Use Cases
 ### UC-DOC-01: Getting Started
