@@ -72,19 +72,40 @@ In this section, we initialize the requirements, requirement identifier and type
 | MISC-01: Deliverables | The candidates are expected to deliver the following artifacts:<ol><li>A Git repository containing all code and inline documentation.</li><li>Any and all project documentation, including plans, database schema and instructional material (such as the user manual).</li><li>A live, functional deployment of the completed product.</li><li>A presentation of their product.</li></ol> | Non-Functional |
 | MISC-02: Presentation | Candidates must produce a 30 minute presentation which introduces the team, and discuss their product in two parts:<br/><br/>**Development (10 min)**. Candidates must discuss the choices made during development, the difficulties they faced and how they overcame them.<br/><br/>**Feature Demonstration (10 min)**. Candidates must produce a brief overview of the functionality of their final product.<br/><br/>**Questions (10 min)**. Sufficient time should remain for the audience to ask the candidates questions. Candidates should be prepared to defend decisions made throught the development process to the satisfaction of those present. Candidates should create a ‘walk-through’ of the core functions of the system. This should include highlighting how the system behaves differently for different user types, and how each user type can achieve their individual goals within the system. | Non-Functional |
 
-
 ## Requirement Analysis Keywords
-## Checklist based Requirement Analysis 
-### Analysis of Requirements Checklist
+Specify keywords used in analysis section.
+| Keyword | Description |
+| :--- | :--- |
+| KeyCloak | Authentication Service used to handle Login Requests |
+
+### Analysis of Requirements
+#### API-02: Login
+We have opted to use KeyCloak as our Authentication Service & as KeyCloak  serves the same purpose as `API-02: Login` which then renders the requirement useless in our case study. This means we will not be handling `API-02: Login` requirement according to the specification.  
+What KeyCloak  handles for us:
+* Authenticates a user. Accepts appropriate parameters in the request body as application/json.
+* A failed authentication attempt should prompt a 401 Unauthorized response.
+* This endpoint should also be subject to a rate limiting policy where if authentication is attempted too many times (unsuccessfully) then requests from the corresponding address should be temporarily ignored.
+* Adjustable threshold for rate limiting.
+
 ### Changes to Requirements
-## Classify Requirements
-### Keywords
-## Requirement Risks
-### Risk Keywords
-### Overall Risks
-## Validation of Requirements
-### Analysis of Validation Checklist
+#### API-02: Login
+```json
+- Authenticates a user. Accepts appropriate parameters in the request body as application/json.
+- A failed authentication attempt should prompt a 401 Unauthorized response.
+  This endpoint should also be subject to a rate limiting policy where if authentication is
+  attempted too many times (unsuccessfully) then requests from the corresponding address should
+  be temporarily ignored. Candidates should decide on an appropriate threshold for rate limiting.
+```
+```markdown
++ Implement KeyCloak into back-end and front-end of application.  
++ Use an authentication tokens to send/retrieve data to the API.
+```
+
 ## Final Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| API-02: Login | Implement KeyCloak into back-end and front-end of application.<ul><li>Use an authentication tokens to send/retrieve data to the API.</li></ul> | Functional |
+
 ## Use Cases
 ### UC-DOC-01: Getting Started
 ### UC-FE-01: Login
