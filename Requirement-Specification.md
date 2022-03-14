@@ -1,0 +1,108 @@
+## Introduction
+The purpose of this case study is to work together as a team and develop an MVP (Most viable product) application following the guidelines and requirements outlined in (Requirements.PDF)[] & (CaseGuide.PDF)[]. We are to create & implement an API, Security, Website & Database management as well as Performance Testing. Together we are a team of four developers, two in Växjö & two in Stockholm working remote to complete this case study.
+
+## Stakeholders
+End-User  
+Project Developers  
+Project Managers  
+Project Owners  
+User
+
+## Requirement Elicitation
+In this section, we initialize the requirements, requirement identifier and types. The Initial requirements are due to be changed and will be reflected in the [Changes to Requirements](#changes-to-requirements) section. In future sections the Requirement Identifier will be referenced.
+
+### Front-End Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| FE-01: Login | <ul><li>Users who do not have an authenticated user session should be presented with the login screen.</li><li>Users should not be able to navigate past the login screen without successfully authenticating.</li><li>The login screen MUST have a registration option.</li><li>Users of the system can have one or more of the following roles: <ul><li>Regular User - Can set and manage exercise goals for a week</li><li>Administrator - Can manage users</li><li>Contributor - Can add/edit exercises, programs and workouts</li></ul></li></ul> | Functional |
+| FE-02: Application Frame | The general layout of the application refers to the frame that surrounds the active fragment of the application. In this instance the frame should contain the following components:<ul><li>An indicator of the currently logged in user.</li><li>A logout button.</li><li>A navigator with links to access the different components of the application.<ul><li>One such link to the “contributors area” should be visible to Contributors only.</li></ul></li> | Functional |
+| FE-03: Goal Dashboard | A dashboard is a common “main fragment” or entry point into many web applications. Typically a dashboard gives a broad overview or report on the status of the system at that point in time. In this instance, the dashboard should have the following features: <ul><li>A large component, displaying an indication of progress towards achieving the weeks goals.<ul><li>A calendar showing the current day</li><li>All users should be able to set goals for the week</li><li>All users should be able to see the days left in the week to achieve their goals</li><li>All users should be able to see their progress towards their goals.</li><li>The progress component should allow the user to view their goal’s in further detail</li></ul></li></ul> | Functional |
+| FE-04: View or Set Goals | This view should show the full detail pertaining to a goal (weekly workouts). The following detail should be present: <ul><li>The period and status of the current goal</li><li>All workouts for the goal, completed and pending</li><li>The reference to the users previously achieved goals</li><li>A interaction to allow the user to log completed workouts for the current goal</li></ul>If a goal has not been set for the week then the following should be present. <ul><li>A list of programs (collections of workouts) which can be set as a goal</li><li>A list of workouts which can be added to the goal<li>A list of exercises which can be compiled into a custom workout to be added to the goal</li><li>Program and or workout suggestions based on ”fitness evaluation”</li><li>A warning if the goal is unrealistic based on the users initial evaluation information</li><li>A button to set the goal for the week</li><li>An option to set the starting date to a day other than the present day</li></ul> | Functional |
+| FE-05: View Program/s | The following view should display details of the programs available and therefore should:<ul><li>Display a list of all currently registered programs</li><li>Should allow the user the option to view programs arranged by category</li><li>Allow the user to view the details of the workouts within the program</li></ul> | Functional |
+| FE-06: View Workout/s | The following view should display details of the workouts available and therefore should:<ul><li>Display list of all currently registered workouts</li><li>Display details of an individually selected workout</li><li>Should allow the user the option to view workouts arranged by type</li><li>Allow the user to view the details of the exercise within the workout</li></ul> | Functional |
+| FE-07: View Exercise/s | The following view should display details of the exercises available and therefore should:<ul><li>Display a list of all currently registered exercises</li><li>Display details of an individually selected exercise</li><li>Should allow the user the option to view exercises arranged by target muscle group</li></ul> | Functional |
+| FE-08: Contributor’s Area - Add and Edit Programs | The following view should display details of the programs that were previously added by the contributor and allow the contributor to:<ul><li>Add a new program which includes:<ul><li>A form to allow the details to be inserted</li><li>A list of workouts which can be used to make up the program</li></ul></li></ul> | Functional |
+| FE-09: Contributor’s Area - Add and Edit Workouts | The following view should display details of the workouts that were previously added by the contributor and allow the contributor to:<ul><li>Add a new workout which includes:<ul><li>A form to allow the details to be inserted</li><li>A list of exercise and editable sets thereof which can be used to make up the workout</li></ul></li></ul> | Functional |
+| FE-10: Contributor’s Area - Add and Edit Exercises | The following view should display details of the exercises that were previously added by the contributor and allow the contributor to:<ul><li>Add a new exercise which includes:<ul><li>A form to allow the details to be inserted</li></ul></li></ul> | Functional |  
+| FE-11: User Profile | A user must be able to create a profile. A user must have a profile to use the system. Therefore, a user who logs in without a profile must be directed to a profile creation form which includes.<ul><li>Insertion of relevant details.</li><li>A fitness level evaluation based on these details which will be used to limit goals.</li><li>Allow the option of submitting a request to be a contributor</li></ul>Users must be able to update their profile.<ul><li>Change email address.</li><li>Change profile picture.</li><li>Change password.</li><li>Change fitness attributes (weight, height etc)</li><li>Allow the option of submitting a request to be a contributor</li><li>Add [Second Factor Authentication.](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/identity-enable-qrcodes?view=aspnetcore-2.2)</li></ul> | Functional |
+
+### API Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| API-01: No Query Parameters | The API must not use query parameters at all. Endpoints should use either Headers or Body (application/json). The only exception to this is that query parameters may be used to provide input to a search operation. | Non-Functional |
+| API-02: Login | `POST /login`<br/>`Authenticates a user. Accepts appropriate parameters in the request body as application/json.`<br/>A failed authentication attempt should prompt a 401 Unauthorized response. This endpoint should also be subject to a rate limiting policy where if authentication is attempted too many times (unsuccessfully) then requests from the corresponding address should be temporarily ignored. Candidates should decide on an appropriate threshold for rate limiting. | Functional |
+| API-03: User | `GET /user`<br/>Returns 303 See Other with the location header set to the URL of the currently authenticated user’s profile; for example: `HTTP/1.1 303 See Other`<br/>Location: `https://example.com/user/:own_user_id`<br/>This endpoint is effectively a shortcut to allow the currently authenticated user to be fetched without the client being aware of the `user_id` beforehand.<br/><br/>`POST /user`<br>Register a new user. Accepts appropriate parameters in the request body as application/json.<br/>`GET /user/:user_id`<br/>Returns information pertaining to the referenced user.<br/><br/>`PATCH /user/:user_id`<br/>Makes a partial update to the user object with the options that have been supplied. Accepts appropriate parameters in the request body as application/json. If an attempt is made to update the password or password hash then the server should return 400 Bad Request. Updating users’ passwords should instead be done using the update_password endpoint described below. Only administrators may modify users’ isAdmin property. All unauthorized attempts to do so should make no changes to the user’s record and respond with 403 Forbidden.<br/><br/>`DELETE /user/:user_id`<br/>Deletes (cascading) a user. Self and admin only.<br/><br/>`POST /user/:user_id/update_password`<br/>Update a user’s password. Accepts appropriate parameters in the request body as application/json. Self only admin. | Functional |
+| API-04: Profile | `GET /profile/profile_id`<br/>Returns detail about current state of the users profile.<br/><br/>`POST /profile`<br/>Creates a new profile. Accepts appropriate parameters in the profile body as application/json.<br/><br/>`PATCH /profile/profile_id`<br/>Executes a partial update of the corresponding `profile_id`. Accepts appropriate parameters in the request body as application/json.<br/><br/>`DELETE /profile/profile_id`<br/>Deletes a profile. User only. | Functional |
+| API-05: Goals | `GET /goal/goal_id`<br/>Returns detail about current state of the users current goal. Must be able to see the current progress. I.E. Completed workouts assigned to a goal.<br/><br/>`POST /goal`<br/>Creates a new goal. Accepts appropriate parameters in the request body as application/json.<br/><br/>`PATCH /goal/goal_id`<br/>Executes a partial update of the corresponding goal_id. Accepts appropriate parameters in the request body as application/json.<br/><br/>`DELETE /goal/goal_id`<br/>This should delete a goal of the corresponding `goal_id` | Functional |
+| API-06: Workout | `GET /workout/workout_id`<br/>Returns details of a workout<br/><br/>`POST /workout`<br/>Creates a new workout. Accepts appropriate parameters in the request body as application/json.<br/>_Contributor only._<br/><br/><br/>`PATCH /workout/workout_id`<br/>Executes a partial update of the workout corresponding to the provided `workout_id`. Accepts appropriate parameters in the request body as application/json.<br/>_Contributor only._<br/>If an unauthorized person attempts to update a workout then the server should respond with 403 Forbidden.<br/><br/>`DELETE /workout/workout_id`<br/>Deletes a workout. Accepts appropriate parameters in the request body as application/json.<br/>_Contributor only._<br/>Deleting a workout may only be done by a contributor and can only delete workouts that they have contributed. If an unauthorized person attempts to delete a workout then the server should respond with 403 Forbidden. | Functional |
+| API-07: Exercise | `GET /exercises`<br/>Returns a list of currently available exercises arranged alphabetically by Target muscle group.<br/><br/>`GET /exercises/exercise_id`<br/>Returns a single exercise corresponding to the provided exercise_id.<br/><br/>`POST /exercise`<br/>Creates a new exercise. Accepts appropriate parameters in the ineligible body as application/json.<br/>_Contributor only._<br/><br/>`PATCH /exercise/:exercise_id`<br/>Executes a partial update of the exercise corresponding to the provided `exercise_id`. Accepts appropriate parameters in the exercise body as application/json.<br/>_Contributor only._<br/><br/>`DELETE /exercise/:exercise_id`<br/>Deletes an exercise.<br/>_Contributor only._ | Functional |
+| API-08: Default Application Responses | The application server should have reasonable responses where the preceding specifications are incomplete:<ul><li>Most successful requests should return either 200 OK, 201 Created or 204 No Content.</li><li>All instances where a database record is created should return 201 Created, with the location of the created resource.</li><li>All instances where the input validation fails or malformed data is passed to an endpoint should return 400 Bad Request.</li><li>All instances where an unauthenticated user is attempting to access endpoints that are strictly authorized (i.e. anything to do with contributor only requests) should return 401 Unauthorized, even if the requested resources don’t exist.</li><li>All instances where the user is authenticated but not authorized to view a particular resource should return 403 Forbidden.</li><li>All instances where requests are made to unknown endpoints should return 404 Not Found.</li><li>Any request where the server enters an error state should fail immediately, without exiting the server process, and return 500 Internal Server Error. While in development, error messages may be included in the response but once deployed the response should not contain any further information. In both cases, the error should also be written to the application log for later debug and analysis.</li><li>Other HTTP response codes may be used where applicable.</li></ul> | Functional |
+
+### Database Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| DB-01: Complete Storage Solution | All data used by the application must be stored in the database and access to the database must be appropriately controlled. | Non-Functional |
+| DB-02: Backups | The database must have a complete backup at least once per day. Backups should be kept for at least seven days. | Non-Functional |
+| DB-03: Database Design | While a partial ERD is supplied in Appendix A, it is incomplete and is provided to the candidates as a suggestion. Candidates must alter, or design from scratch, and document a database schema for use by this solution. | Non-Functional |
+
+### Security Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| SEC-01: User Authentication | Users should be authenticated appropriately before being allowed to interact with the system. All API endpoints (unless otherwise marked) should require an appropriate bearer token to be supplied in the Authorization header of the request. [2FA](https://authy.com/what-is-2fa/) should be enforced.<br/><br/>It is recommended to use an external authentication provider (such as Microsoft, Google, or Gitlab) and the OpenID Connect [Auth Code Flow](https://openid.net/specs/openid-connect-core-1_0.html). If desired, a self-hosted identity provider can be quickly deployed using [Docker](https://hub.docker.com/r/jboss/keycloak/) and [Keycloak](https://www.keycloak.org/).<br/><br/>Failed authentication attempts should prompt a 401 Unauthorized response. Authentication related endpoints should also be subject to a rate limiting policy where, if authentication is attempted too many times (unsuccessfully), then requests from the corresponding address should be temporarily ignored. Candidates should decide on an appropriate threshold for rate limiting. | Functional |
+| SEC-02: Input Sanitation | All endpoints that accept input from users must ensure that the provided data is appropriately sanitized or escaped so that it cannot be used in an XSS or injection | Non-Functional |
+| SEC-03: Credential Storage | Care should be taken to ensure that administrative credentials (i.e. database credentials) are not hard coded into the application and are instead provided to the application using environment variables. | Non-Functional |
+| SEC-04: HTTPS | The final, public facing deployment of the application should enforce communication only over HTTPS. | Non-Functional |
+
+### Performance Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| PRF-01: Loading Time | The system is expected to be responsive at all times and not ‘hang’ or take excessive time to perform actions. | Non-Functional |
+| PRF-02: Error Messages | In the event of an error case, the user should be shown a meaningful error message describing what they have done wrong without being confusing. While error messages should be comprehensive, care should be taken not to expose sensitive information that could compromise the security of the application. | Non-Functional |
+
+### Documentation Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| DOC-01: User Manual | Candidates should submit a user manual containing instructions for how to perform each action within the system with accompanying screenshots. | Non-Functional |
+| DOC-02: API Documentation | Candidates should submit a detailed listing of each API endpoint they create with the following information:<ol><li>Endpoint method.</li><li>Endpoint path.</li><li>Required and accepted headers.</li><li>Accepted parameters</li><li>Expected changes to the data.</li><li>Possible responses and their meanings.</li><li>Possible error cases with explanations.</li></ol> | Non-Functional |
+| DOC-03: README.md | Candidates should provide a README file with the following information:<ol><li>A name for the project</li><li>A list of team members and project participants</li><li>Detailed installation instructions to run the service from scratch.</li></ol>The previously mentioned API documentation MAY also be included in the README as opposed to being a separate document.<br/><br/>The user manual MAY NOT be included as part of the README and must be a separate document. | Non-Functional |
+
+### Other / Miscellaneous Requirements
+| Identifier | Requirement | Type |
+| :--------- | :---------- | :--- |
+| MISC-01: Deliverables | The candidates are expected to deliver the following artifacts:<ol><li>A Git repository containing all code and inline documentation.</li><li>Any and all project documentation, including plans, database schema and instructional material (such as the user manual).</li><li>A live, functional deployment of the completed product.</li><li>A presentation of their product.</li></ol> | Non-Functional |
+| MISC-02: Presentation | Candidates must produce a 30 minute presentation which introduces the team, and discuss their product in two parts:<br/><br/>**Development (10 min)**. Candidates must discuss the choices made during development, the difficulties they faced and how they overcame them.<br/><br/>**Feature Demonstration (10 min)**. Candidates must produce a brief overview of the functionality of their final product.<br/><br/>**Questions (10 min)**. Sufficient time should remain for the audience to ask the candidates questions. Candidates should be prepared to defend decisions made throught the development process to the satisfaction of those present. Candidates should create a ‘walk-through’ of the core functions of the system. This should include highlighting how the system behaves differently for different user types, and how each user type can achieve their individual goals within the system. | Non-Functional |
+
+
+## Requirement Analysis Keywords
+## Checklist based Requirement Analysis 
+### Analysis of Requirements Checklist
+### Changes to Requirements
+## Classify Requirements
+### Keywords
+## Requirement Risks
+### Risk Keywords
+### Overall Risks
+## Validation of Requirements
+### Analysis of Validation Checklist
+## Final Requirements
+## Use Cases
+### UC-DOC-01: Getting Started
+### UC-FE-01: Login
+
+## Test Cases
+### Overview
+### Functional
+#### TC-FE-01: SignUp
+#### TC-FE-02: Login
+### Non-Functional
+#### TC-BE-01: Database
+
+## Performance Requirements
+### Activity Diagram
+
+## Model UML Requirements
+### Class Diagrams
+#### CD-FE-01: Login
+
+## State/Activity Diagrams
+### SAD-BE-01: Authentication
