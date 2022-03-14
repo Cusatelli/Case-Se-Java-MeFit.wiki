@@ -145,6 +145,61 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | DOC-04: Requirements Specification | Candidates should provide a document specifying all the requirements needed to fulfill [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product).<br/><br/>Analyzition of requirements and adjustments made.<br/><br/>As well as use/test-cases for the critical points in the project. | Non-Functional |
 | DOC-05: Design Document | Candidates should provide a document describing the design process of the: <ul><li>Requirement specifications<li></li>Requirements<li></li>Issues<li></li>Performance<li></li>Component Implementation</li></ol> | Non-Functional |
 
+## Validation of Requirements
+| Identifier | Status | Issues |
+| :--------- | :----: | :-------- |
+|  |
+| <h3>Front-End</h3> |
+|  |
+| FE-01: Login | ⚡ | [#23](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/23), [#24](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/24), |
+| FE-02: Application Frame | ✔️ | [#7](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/7) |
+| FE-03: Goal Dashboard | ❌ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8) |
+| FE-04: View or Set Goals | ❌ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8), [#9](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/9), [#10](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/10), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#12](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/12) |
+| FE-05: View Program/s | ✔️ | [#13](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/13) |
+| FE-06: View Workout/s | ✔️ | [#20](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/20) |
+| FE-07: View Exercise/s | ✔️ | [#21](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/21) |
+| FE-08: Contributor’s Area - Add and Edit Programs | ❌ |  |
+| FE-09: Contributor’s Area - Add and Edit Workouts | ❌ |  |
+| FE-10: Contributor’s Area - Add and Edit Exercises | ❌ | |
+| FE-11: User Profile | ⚡ | [#16](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/16), [#17](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/17) [#18](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/18) |
+|  |
+| <h3>API</h3> |
+|  |
+| API-01: No Query Parameters | ⚡ | |
+| API-02: Login | ⚡ | [#22](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/22) |
+| API-03: User | ✔️ | [#25](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/25) |
+| API-04: Profile | ✔️ | [#43](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/43), [#49](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/49) |
+| API-05: Goals	| ❌ | [#44](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/44) |
+| API-06: Workout | ✔️ | [#26](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/26) |
+| API-07: Exercise | ✔️ | [#27](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/27) |
+| API-08: Default Application Responses	| ❌ | |
+|  |
+| <h3>Database</h3> |
+|  |
+| DB-01: Complete Storage Solution | ⚡ |  |
+| DB-02: Backups | ❌ | |
+| DB-03: Database Design | ⚡ | |
+|  |
+| <h3>Security</h3> |
+|  |
+| SEC-01: User Authentication | ❌ | [#39](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/39) |
+| SEC-02: Input Sanitation | ❌ | |
+| SEC-03: Credential Storage | ❌ | |
+| SEC-04: HTTPS | ❌ | |
+|  |
+| <h3>Performance</h3> |
+|  |
+| PRF-01: Loading Time | ❌ | [#14](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/14) |
+| PRF-02: Error Messages | ❌ | |
+|  |
+| <h3>Documentation</h3> |
+|  |
+| DOC-01: User Manual | ⚡ | [#28](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/28) |
+| DOC-02: API Documentation | ⚡ | [#19](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/19) |
+| DOC-03: README.md | ⚡ | [#15](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/15) |
+| DOC-04: Requirements Specification | ⚡ | [#64](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/64) |
+| DOC-05: Design Document | ❌ |  |
+
 ## Use Cases
 ### UC-DOC-01: Getting Started
 ### UC-FE-01: Login
