@@ -1,5 +1,12 @@
 # Welcome to the Se-Java-MeFit Application Case!
 
+## MeFit Case Pages:
+* [User Manual](https://github.com/Cusatelli/Case-Se-Java-MeFit/wiki/User-Manual)
+* [API Documentation](https://github.com/Cusatelli/Case-Se-Java-MeFit/wiki/API-Documentation)
+* [README](https://github.com/Cusatelli/Case-Se-Java-MeFit/tree/main/)
+* [Requirement Specification](https://github.com/Cusatelli/Case-Se-Java-MeFit/wiki/Requirement-Specification)
+* [Design Document](https://github.com/Cusatelli/Case-Se-Java-MeFit/wiki/Design-Document)
+
 ## Useful links:
 * #### GitHub
   * [Back-End](https://github.com/Cusatelli/Case-Se-Java-MeFit/)
