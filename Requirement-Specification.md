@@ -169,7 +169,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | API-02: Login | ⚡ | [#22](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/22) |
 | API-03: User | ✔️ | [#25](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/25) |
 | API-04: Profile | ✔️ | [#43](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/43), [#49](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/49) |
-| API-05: Goals	| ❌ | [#44](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/44) |
+| API-05: Goals	| ✔️ | [#44](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/44) |
 | API-06: Workout | ✔️ | [#26](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/26) |
 | API-07: Exercise | ✔️ | [#27](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/27) |
 | API-08: Default Application Responses	| ❌ | |
