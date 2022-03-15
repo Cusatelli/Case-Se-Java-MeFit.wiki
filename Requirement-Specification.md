@@ -158,9 +158,9 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | FE-05: View Program/s | ✔️ | [#13](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/13) |
 | FE-06: View Workout/s | ✔️ | [#20](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/20) |
 | FE-07: View Exercise/s | ✔️ | [#21](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/21) |
-| FE-08: Contributor’s Area - Add and Edit Programs | ❌ |  |
-| FE-09: Contributor’s Area - Add and Edit Workouts | ❌ |  |
-| FE-10: Contributor’s Area - Add and Edit Exercises | ❌ | |
+| FE-08: Contributor’s Area - Add and Edit Programs | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
+| FE-09: Contributor’s Area - Add and Edit Workouts | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
+| FE-10: Contributor’s Area - Add and Edit Exercises | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
 | FE-11: User Profile | ⚡ | [#16](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/16), [#17](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/17) [#18](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/18) |
 |  |
 | <h3>API</h3> |
