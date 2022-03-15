@@ -172,7 +172,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | API-05: Goals	| ✔️ | [#44](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/44) |
 | API-06: Workout | ✔️ | [#26](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/26) |
 | API-07: Exercise | ✔️ | [#27](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/27) |
-| API-08: Default Application Responses	| ❌ | |
+| API-08: Default Application Responses	| ❌ | [#67](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/67) |
 |  |
 | <h3>Database</h3> |
 |  |
