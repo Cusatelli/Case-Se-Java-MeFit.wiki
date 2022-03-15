@@ -198,4 +198,4 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | DOC-02: API Documentation | ⚡ | [#19](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/19) |
 | DOC-03: README.md | ⚡ | [#15](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/15) |
 | DOC-04: Requirements Specification | ⚡ | [#64](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/64) |
-| DOC-05: Design Document | ❌ |  |
+| DOC-05: Design Document | ⚡ | [#66](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/66) |
