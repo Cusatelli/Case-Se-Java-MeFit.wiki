@@ -190,7 +190,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | <h3>Performance</h3> |
 |  |
 | PRF-01: Loading Time | ❌ | [#14](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/14) |
-| PRF-02: Error Messages | ❌ | |
+| PRF-02: Error Messages | ❌ | [#71](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/71) |
 |  |
 | <h3>Documentation</h3> |
 |  |
