@@ -146,6 +146,12 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | DOC-05: Design Document | Candidates should provide a document describing the design process of the:<ul><li>Requirement specifications</li><li>Requirements</li><li>Issues</li><li>Performance</li><li>Component Implementation</li></ol> | Non-Functional |
 
 ## Validation of Requirements
+| Icon | Description |
+| :--: | :---------- |
+| ✔️ | Completed |
+| ⚡ | In Progress |
+| ❌ | Not Started |
+
 | Identifier | Status | Issues |
 | :--------- | :----: | :-------- |
 |  |
