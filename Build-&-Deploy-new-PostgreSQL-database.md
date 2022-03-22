@@ -226,7 +226,7 @@ Now that we have setup all our data to be interpreted by Heroku correctly we nee
 
    4. When Heroku is done & you have built your Gradle you can push your Docker Container to the web app.
    ```bash
-   heroku container:push -a <your-name-here>
+   heroku container:push -a <your-name-here> web
    ```
    This will take some time, so make sure you have something tasty ☕ to drink while waiting...
 
