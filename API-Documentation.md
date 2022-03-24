@@ -20,7 +20,7 @@ Login to get access to the API with your token-key [here]().
 `endpoint` is the location after API_URL. Meaning, if you want to fetch an user with the ID 1 you would type `user/1` as your endpoint.
 
 ```javascript
-const fetch = async (endpoint) => {
+const get = async (endpoint) => {
     try {
         // Url to GET from API with a response
         const response = await fetch(`${API_URL}/${endpoint}`);
@@ -45,7 +45,7 @@ const fetch = async (endpoint) => {
 
 #### POST
 ```javascript
-const createExercise = async (exercise, endpoint) => {
+const post = async (object, endpoint) => {
     try {
         // Url to POST to API with a response
         const response = await fetch(`${API_URL}/${endpoint}`, {
@@ -54,7 +54,7 @@ const createExercise = async (exercise, endpoint) => {
                 "Content-Type": "application/json",
             },
             body: JSON.stringify({
-                ...exercise,
+                ...object,
             }),
         });
 
