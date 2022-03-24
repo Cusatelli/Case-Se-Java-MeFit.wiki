@@ -17,6 +17,102 @@ Login to get access to the API with your token-key [here]().
 ## Guides & Tutorials
 ### Quick-Start Guide
 
+## Endpoints
+For a more detailed and always up to date version of the endpoints please refer to our [Swagger OpenAPI Documentation](http://case-se-java-mefit.herokuapp.com/swagger-ui/index.html)
+### Address
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/address
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/address/{id}
+```
+
+### Exercise
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/exercise
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/exercise/{id}
+```
+
+### Goal
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/goal
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/goal/{id}
+```
+
+### Profile
+#### Get all Profiles
+```
+http://case-se-java-mefit.herokuapp.com/api/profile
+```
+#### Get Profile By Id
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{id}
+```
+#### Update Profile data
+replace `{id}` with your numerical id value & `{data}` with your object type i.e Exercise, Program etc.
+
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{id}/{data}
+```
+
+### Program
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/program
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/program/{id}
+```
+
+### Set
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/set
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/set/{id}
+```
+
+### User
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/user
+```
+#### By ID
+replace `{id}` with your string id value (KeyCloak)
+```
+http://case-se-java-mefit.herokuapp.com/api/user/{id}
+```
+
+### Workout
+#### General
+```
+http://case-se-java-mefit.herokuapp.com/api/workout
+```
+#### By ID
+replace `{id}` with your numerical id value
+```
+http://case-se-java-mefit.herokuapp.com/api/workout/{id}
+```
+
 ## How to use
 ### GET
 `endpoint` is the location after `API_URL`. Meaning, if you want to get an user with the ID `1` you would type `"user/1"` as your endpoint.
@@ -193,13 +289,4 @@ async function registerUser(keycloak, user) {
 }
 ```
 
-## Endpoints
-### Address
-### Exercise
-### Goal
-### Profile
-### Program
-### Set
-### User
-### Workout
 <div align="right">Work in Progress</div>
