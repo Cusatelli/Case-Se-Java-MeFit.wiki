@@ -17,7 +17,7 @@ Login to get access to the API with your token-key [here]().
 ## Guides & Tutorials
 ### Quick-Start Guide
 #### GET
-`endpoint` is the location after API_URL. Meaning, if you want to fetch an user with the ID 1 you would type `user/1` as your endpoint.
+`endpoint` is the location after `API_URL`. Meaning, if you want to get an user with the ID `1` you would type `"user/1"` as your endpoint.
 
 ```javascript
 const get = async (endpoint) => {
@@ -44,6 +44,10 @@ const get = async (endpoint) => {
 ```
 
 #### POST
+`object` is the data you wish to send to the database. For example an Exercise.<br>
+ `endpoint` is the location after `API_URL`.<br>
+ So, if you want to create an exercise you would type `"exercise"` as your endpoint and pass in the `exercise object` as the data you want to create.
+
 ```javascript
 const post = async (object, endpoint) => {
     try {
@@ -77,6 +81,11 @@ const post = async (object, endpoint) => {
 ```
 
 #### PATCH
+`id` is the data objects identification token in the database. This must match the object you wish to modify.<br>
+`object` is the data you wish to send to the database. For example an Exercise.<br>
+ `endpoint` is the location after `API_URL`.<br>
+ Thus, if you want to update an exercise you would type (for example) `1` as the ID, the `exercise object` you modified & `"exercise"` as your endpoint.
+
 ```javascript
 const patch = async (id, object, endpoint) => {
     try {
@@ -111,6 +120,10 @@ const patch = async (id, object, endpoint) => {
 ```
 
 #### DELETE
+`id` is the data objects identification token in the database. This must match the object you wish to delete.<br>
+ `endpoint` is the location after `API_URL`.<br>
+ Thus, if you want to delete an exercise you would type (for example) `1` as the ID & `"exercise"` as your endpoint.
+
 ```javascript
 const delete = async (id, endpoint) => {
     try {
@@ -137,8 +150,8 @@ const delete = async (id, endpoint) => {
 }
 ```
 
-### Example
-#### Create an user with KeyCloak
+## Examples & Use Cases
+### Create an user with KeyCloak in JavaScript
 ```javascript
 async function registerUser(keycloak, user) { 
     // Options - Set method (GET, POST, PATCH etc)
@@ -178,9 +191,6 @@ async function registerUser(keycloak, user) {
 }
 ```
 
-<div align="right">Work in Progress</div>
-
-## Examples & Use Cases
 ## Endpoints
 ### Address
 ### Exercise
