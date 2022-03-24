@@ -78,8 +78,16 @@ The reasons for choosing the Repository design pattern over any other pattern is
 
 The repository pattern is based on CRUD (Create, Read, Update, Delete) & has a generic abstract overview of how the application works without needing to sift through implementations to understand the application.
 
+The main concern with using the Repository design pattern over something like DAO is that it adds a layer of complexity to the developer during developement to keep all the chains up to date with the latest changes. For instance if you want the User ID to use a String type instead of an Integer half way through development there are many more files and methods than needs to be refactored before the application will respond again.
+
+This however, can also makes the system more prone to bugs due to missed refactors.
+
+On the other end you could argue it makes the system more reliable as you will detect any incorrect input values earlier in development.
+
 ### Hosting
 We are hosting our Backend, Frontend and Authentication through [Heroku](https://heroku.com) which is a free hosting platform (it also offers paid tiers!) that are generous and fulfills our needs for this case perfectly.
+
+Though as it is a service with paid tiers, certain limitations are imposed on the free tier users. Such as limited amount of deploys per month for instance. This means that we have to be careful on how often we deploy our application to the web before we would eventually run out of deploys during our 1 month case.
 
 ### Database
 We went with PostgreSQL and Hibernate for our database and database handling. PostgreSQL has a lot of capability. It is built using an object-relational model which supports complex data structures and a breadth of built-in user defined data types.
