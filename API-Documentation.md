@@ -14,9 +14,6 @@ Login to get access to the API with your token-key [here]().
 
 <div align="right">Work in Progress</div>
 
-## Guides & Tutorials
-### Quick-Start Guide
-
 ## Endpoints
 For a more detailed and always up to date version of the endpoints please refer to our [Swagger OpenAPI Documentation](http://case-se-java-mefit.herokuapp.com/swagger-ui/index.html)
 ### Address
@@ -249,7 +246,31 @@ const delete = async (id, endpoint) => {
 ```
 
 ## Examples & Use Cases
-### Create an user with KeyCloak in JavaScript
+<div align="right"><b>Work in Progress</b></div>
+
+### Quick-Start Guide
+Lets start with creating an user before we continue.
+A typical user object might look something like this:
+```javascript
+const user = {
+    id: null,
+    firstName: "John",
+    lastName: "Doe",
+    password: "123SecretPassword",
+    isContributor: false,
+    isAdmin: false
+}
+```
+Note that the user ID is not set to anything yet. This is because KeyCloak will generate a new userId for us behind the scenes.
+
+This ID will look something like this:
+```javascript
+"jdaw7921-79da-982s-sk89-789da89wa8sa"
+```
+
+<div align="right"><b>Work in Progress</b></div>
+
+#### Create an user with KeyCloak in JavaScript
 ```javascript
 async function registerUser(keycloak, user) { 
     // Options - Set method (GET, POST, PATCH etc)
@@ -276,6 +297,31 @@ async function registerUser(keycloak, user) {
             },
             body: await JSON.stringify(user)
         });
+
+        // Extract data from response
+        const data = await response.json();
+
+        // on success
+        return [null, data];
+    } catch(error) {
+        // on failure
+        return [error.message, null];
+    }
+}
+```
+
+Once the user has been created the Backend will have created a userprofile for us automatically. If we want to see our profile and edit it we would simply get our user by the ID and look at the profile json output.
+```javascript
+const getProfile = async () => {
+    try {
+        // Url to GET from API with a response
+        const response = await fetch(`${API_URL}/user/jdaw7921-79da-982s-sk89-789da89wa8sa`);
+
+        // If you do not get a 200 response back from the API
+        if(!response.ok) {
+            // error message
+            return new Error(`Could not fetch ${endpoint}.`);
+        }
 
         // Extract data from response
         const data = await response.json();
