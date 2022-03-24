@@ -16,19 +16,52 @@ Login to get access to the API with your token-key [here]().
 
 ## Guides & Tutorials
 ### Quick-Start Guide
-#### Fetch data from API
+#### GET
 `endpoint` is the location after API_URL. Meaning, if you want to fetch an user with the ID 1 you would type `user/1` as your endpoint.
 
 ```javascript
 const fetch = async (endpoint) => {
     try {
-        // Url to fetch from API with a response
+        // Url to GET from API with a response
         const response = await fetch(`${API_URL}/${endpoint}`);
 
         // If you do not get a 200 response back from the API
         if(!response.ok) {
             // error message
             return new Error(`Could not fetch ${endpoint}.`);
+        }
+
+        // Extract data from response
+        const data = await response.json();
+
+        // on success
+        return [null, data];
+    } catch(error) {
+        // on failure
+        return [error.message, null];
+    }
+}
+```
+
+#### POST
+```javascript
+const createExercise = async (exercise, endpoint) => {
+    try {
+        // Url to POST to API with a response
+        const response = await fetch(`${API_URL}/${endpoint}`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+                ...exercise,
+            }),
+        });
+
+        // If you do not get a 200 response back from the API
+        if(!response.ok) {
+            // error message
+            return new Error(`Could not POST ${endpoint}.`);
         }
 
         // Extract data from response
@@ -73,9 +106,6 @@ async function registerUser(keycloak, user) {
     }
 }
 ```
-
-#### Create new Program
-
 
 <div align="right">Work in Progress</div>
 
