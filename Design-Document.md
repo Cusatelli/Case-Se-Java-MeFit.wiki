@@ -72,7 +72,15 @@ It is not easy to create an application. There are many moving parts, but before
 We had to make a choice and here is why:
 
 ### Design pattern
+We have decided to use the Repository design pattern as it is a pattern which was recommended over the simpler DAO design pattern previously commonly used.
+
+The reasons for choosing the Repository design pattern over any other pattern is it centralises the handling of domain objects, abstraction of domain layers and is much more scaleable than many other design patterns which allows developers to develop and maintain a larger codebase with a better overview and more readable code.
+
+The repository pattern is based on CRUD (Create, Read, Update, Delete) & has a generic abstract overview of how the application works without needing to sift through implementations to understand the application.
+
 ### Hosting
+We are hosting our Backend, Frontend and Authentication through [Heroku](https://heroku.com) which is a free hosting platform (it also offers paid tiers!) that are generous and fulfills our needs for this case perfectly.
+
 ### Database
 We went with PostgreSQL and Hibernate for our database and database handling. PostgreSQL has a lot of capability. It is built using an object-relational model which supports complex data structures and a breadth of built-in user defined data types.
 
