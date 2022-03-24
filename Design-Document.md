@@ -35,6 +35,24 @@ To host our services we are using Herokus Free tier which is generous enough for
 ## Reference to requirements
 ### Profile
 ### Database
+#### Backups
+Source: [https://devcenter.heroku.com/articles/heroku-postgres-backups](https://devcenter.heroku.com/articles/heroku-postgres-backups)
+
+Schedule backup at 00:00 Swedish time:
+```bash
+heroku pg:backups:schedule DATABASE_URL --at "08:00 America/Los_Angeles" --app <your-name-here>
+```
+
+View Scheduled backups:
+```bash
+heroku pg:backups:schedules --app <your-name-here>
+```
+
+Cancel Scheduled backup:
+```bash
+heroku pg:backups:unschedule DATABASE_URL --app <your-name-here>
+```
+
 ### Authentication
 <br/><hr>
 
