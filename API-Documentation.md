@@ -76,7 +76,69 @@ const post = async (object, endpoint) => {
 }
 ```
 
-#### Create a user
+#### PATCH
+```javascript
+const patch = async (id, object, endpoint) => {
+    try {
+        // Url to PATCH in API by ID with a response
+        const response = await fetch(`${API_URL}/${endpoint}/${id}`, {
+            method: "PATCH",
+            headers: {
+                "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+                ...object,
+            }),
+        });
+
+        // If you do not get a 200 response back from the API
+        if(!response.ok) {
+            // error message
+            return new Error(`Could not PATCH ${endpoint}.`);
+        }
+
+        // Extract data from response
+        const data = await response.json();
+
+        // on success
+        return [null, data];
+    } catch(error) {
+        // on failure
+        return [error.message, null];
+    }
+};
+
+```
+
+#### DELETE
+```javascript
+const delete = async (id, endpoint) => {
+    try {
+        // Url to DELETE from API by ID with a response
+        const response = await fetch(`${API_URL}/${endpoint}/${id}`, {
+            method: "DELETE",
+        });
+
+        // If you do not get a 200 response back from the API
+        if(!response.ok) {
+            // error message
+            return new Error(`Could not DELETE ${endpoint}.`);
+        }
+
+        // Extract data from response
+        const data = await response.json();
+
+        // on success
+        return [null, data];
+    } catch(error) {
+        // on failure
+        return [error.message, null];
+    }
+}
+```
+
+### Example
+#### Create an user with KeyCloak
 ```javascript
 async function registerUser(keycloak, user) { 
     // Options - Set method (GET, POST, PATCH etc)
@@ -93,7 +155,16 @@ async function registerUser(keycloak, user) {
 
     try {
         // Url to fetch from API with a response
-        const response = await fetch(`${API_URL}/user`, options);
+        const response = await fetch(`${API_URL}/user`, {
+            method: 'POST',
+            headers: {
+                "Authorization": `Bearer ${keycloak.token}`,
+                "Content-Type": "application/json",
+                "Access-Control-Allow-Origin": `${API_URL}`,
+                "Access-Control-Allow-Credentials": "true"
+            },
+            body: await JSON.stringify(user)
+        });
 
         // Extract data from response
         const data = await response.json();
