@@ -183,7 +183,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | <h3>Database</h3> |
 |  |
 | DB-01: Complete Storage Solution | ⚡ |  |
-| DB-02: Backups | ⚡ | |
+| DB-02: Backups | ✔️ | |
 | DB-03: Database Design | ⚡ | |
 |  |
 | <h3>Security</h3> |
