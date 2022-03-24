@@ -40,17 +40,17 @@ Source: [https://devcenter.heroku.com/articles/heroku-postgres-backups](https://
 
 Schedule backup at 00:00 Swedish time:
 ```bash
-heroku pg:backups:schedule DATABASE_URL --at "08:00 America/Los_Angeles" --app <your-name-here>
+heroku pg:backups:schedule DATABASE_URL --at "08:00 America/Los_Angeles" --app <heroku-app-name-here>
 ```
 
 View Scheduled backups:
 ```bash
-heroku pg:backups:schedules --app <your-name-here>
+heroku pg:backups:schedules --app <heroku-app-name-here>
 ```
 
 Cancel Scheduled backup:
 ```bash
-heroku pg:backups:unschedule DATABASE_URL --app <your-name-here>
+heroku pg:backups:unschedule DATABASE_URL --app <heroku-app-name-here>
 ```
 
 ### Authentication

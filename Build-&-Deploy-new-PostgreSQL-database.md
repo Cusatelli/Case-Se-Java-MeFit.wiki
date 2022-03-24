@@ -209,7 +209,7 @@ Now that we have setup all our data to be interpreted by Heroku correctly we nee
    ```
    2. Once logged in you can create your heroku app:
    ```bash
-   heroku create <your-name-here>
+   heroku create <heroku-app-name-here>
    ```
    **Note:** if you leave the `<your-name-here>` blank Heroku will generate a random name for you.  
    As seen below:
@@ -226,13 +226,13 @@ Now that we have setup all our data to be interpreted by Heroku correctly we nee
 
    4. When Heroku is done & you have built your Gradle you can push your Docker Container to the web app.
    ```bash
-   heroku container:push -a <your-name-here> web
+   heroku container:push -a <heroku-app-name-here> web
    ```
    This will take some time, so make sure you have something tasty ☕ to drink while waiting...
 
    5. Lastly you can run to "publish" your database to the web!
    ```bash
-   heroku container:release -a <your-name-here> web
+   heroku container:release -a <heroku-app-name-here> web
    ```
    
    6. To see your magnificent database type in the Command Prompt
