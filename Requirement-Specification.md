@@ -159,14 +159,14 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 |  |
 | FE-01: Login | ⚡ | [#23](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/23), [#24](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/24), |
 | FE-02: Application Frame | ✔️ | [#7](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/7) |
-| FE-03: Goal Dashboard | ❌ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8) |
-| FE-04: View or Set Goals | ❌ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8), [#9](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/9), [#10](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/10), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#12](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/12) |
+| FE-03: Goal Dashboard | ✔️ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8) |
+| FE-04: View or Set Goals | ⚡ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8), [#9](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/9), [#10](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/10), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#12](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/12) |
 | FE-05: View Program/s | ✔️ | [#13](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/13) |
 | FE-06: View Workout/s | ✔️ | [#20](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/20) |
 | FE-07: View Exercise/s | ✔️ | [#21](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/21) |
-| FE-08: Contributor’s Area - Add and Edit Programs | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
+| FE-08: Contributor’s Area - Add and Edit Programs | ✔️ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
 | FE-09: Contributor’s Area - Add and Edit Workouts | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
-| FE-10: Contributor’s Area - Add and Edit Exercises | ⚡ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
+| FE-10: Contributor’s Area - Add and Edit Exercises | ✔️ | [#72](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/72) |
 | FE-11: User Profile | ✔️ | [#16](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/16), [#17](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/17), [#18](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/18) |
 |  |
 | <h3>API</h3> |
@@ -178,7 +178,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | API-05: Goals	| ✔️ | [#44](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/44) |
 | API-06: Workout | ✔️ | [#26](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/26) |
 | API-07: Exercise | ✔️ | [#27](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/27) |
-| API-08: Default Application Responses	| ❌ | [#67](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/67) |
+| API-08: Default Application Responses	| ✔️ | [#67](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/67) |
 |  |
 | <h3>Database</h3> |
 |  |
@@ -195,8 +195,8 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 |  |
 | <h3>Performance</h3> |
 |  |
-| PRF-01: Loading Time | ❌ | [#14](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/14) |
-| PRF-02: Error Messages | ❌ | [#71](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/71) |
+| PRF-01: Loading Time | ⚡ | [#14](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/14) |
+| PRF-02: Error Messages | ✔️ | [#71](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/71) |
 |  |
 | <h3>Documentation</h3> |
 |  |
