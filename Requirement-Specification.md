@@ -145,6 +145,35 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 | DOC-04: Requirements Specification | Candidates should provide a document specifying all the requirements needed to fulfill [MVP](https://en.wikipedia.org/wiki/Minimum_viable_product).<br/><br/>Analyzition of requirements and adjustments made.<br/><br/>As well as use/test-cases for the critical points in the project. | Non-Functional |
 | DOC-05: Design Document | Candidates should provide a document describing the design process of the:<ul><li>Requirement specifications</li><li>Requirements</li><li>Issues</li><li>Performance</li><li>Component Implementation</li></ol> | Non-Functional |
 
+## MVP
+Most Viable Product
+| Identifier | Requirement | Status |
+| :--------- | :---------- | :----: | 
+| FE-01 | Login | ✔️ |
+| FE-02 | Create Application Frame | ✔️ |
+| FE-03 | Create Goal Dashboard | ✔️ |
+| FE-05 | View Program/s | ✔️ |
+| FE-06 | View Workout/s | ✔️ |
+| FE-07 | View Exercise/s | ✔️ |
+| FE-08 | Add & Edit Program/s | ✔️ |
+| FE-09 | Add & Edit Workout/s | ✔️ |
+| FE-10 | Add & Edit Exercise/s | ✔️ |
+| FE-11 | User Profile | ✔️ |
+| DOC-01 | User Manual | ⚡ |
+| DOC-02 | API Documentation | ⚡ |
+| DOC-03 | README.md | ⚡ |
+| DOC-04 | Requirement Specification | ⚡ |
+| DOC-05 | Design Document | ⚡ |
+| API-02 | Login | ✔️ |
+| API-03 | User | ✔️ |
+| API-04 | Profile | ✔️ |
+| API-05 | Goal | ✔️ |
+| API-06 | Workout | ✔️ |
+| API-07 | Exercise | ✔️ |
+| API-08 | Default Application Responses | ✔️ |
+| SEC-01 | User Authentication | ✔️ |
+| DB-02 | Backups | ✔️ |
+
 ## Validation of Requirements
 | Icon | Description |
 | :--: | :---------- |
