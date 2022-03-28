@@ -155,9 +155,9 @@ Most Viable Product
 | FE-05 | View Program/s | ✔️ |
 | FE-06 | View Workout/s | ✔️ |
 | FE-07 | View Exercise/s | ✔️ |
-| FE-08 | Add & Edit Program/s | ✔️ |
-| FE-09 | Add & Edit Workout/s | ✔️ |
-| FE-10 | Add & Edit Exercise/s | ✔️ |
+| FE-08 | Contributor’s Area - Add and Edit Program/s | ✔️ |
+| FE-09 | Contributor’s Area - Add and Edit Workout/s | ✔️ |
+| FE-10 | Contributor’s Area - Add and Edit  Exercise/s | ✔️ |
 | FE-11 | User Profile | ✔️ |
 | API-03 | User | ✔️ |
 | API-04 | Profile | ✔️ |
@@ -182,7 +182,7 @@ Starting in order of `MeFit Case` requirements:
 
 | Identifier | Requirement | Reasoning | Status | 
 | :--------- | :---------- | :-------- | :----: |
-| FE-04 | View / Set Goals | Having goals is important to complete a difficult or monotone task, however, in the grand scheme of our application it does not make sense to focus on an aspect which can be demonstrated elsewhere in the application. We would like to implement Goals at a later date, however, they are not essential to make the application work as intended. | ❌ |
+| FE-04 | View / Set Goals | Having goals is important to complete a difficult or monotone task, however, in the grand scheme of our application it does not make sense to focus on an aspect which can be demonstrated elsewhere in the application. We would like to implement Goals at a later date, however, they are not essential to make the application work as intended. | ⚡ |
 | API-01 | No Query Parameters | We anticipate that we will complete this requirement per automatically, however, we do not consider this something that we should put energy into as by using Hibernate in Springboot with Repository Design Pattern allows us to modify our endpoints quite freely. | ⚡ |
 | API-02 | Login | As we decided in our planning phase that we were going to implement KeyCloak Services to handle our authentication we did not need to handle authentication in our back-end. | ❌ |
 | DB-03 | Database Design | By inspecting the MeFit Case document we decided that with only a few minor alterations we can get an MVP out in time without needing to redesign the whole database design. | ❌ |
