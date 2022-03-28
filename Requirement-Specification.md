@@ -170,8 +170,6 @@ Most Viable Product
 | DOC-01 | User Manual | ⚡ |
 | DOC-02 | API Documentation | ⚡ |
 | DOC-03 | README.md | ⚡ |
-| DOC-04 | Requirement Specification | ⚡ |
-| DOC-05 | Design Document | ⚡ |
 | MISC-01 | Deliverables | ⚡ |
 | MISC-02 | Presentation | ⚡ |
 
@@ -191,6 +189,8 @@ Starting in order of `MeFit Case` requirements:
 | SEC-04 | HTTPS | HTTP Security is important, however, due to timeconstraints and limited knowledge on how to work with CORS and HTTPS overall we decided that server communication could also allow HTTP. We would however work towards only allowing HTTPS eventually. | ⚡ |
 | PRF-01 | Loading Time | During our previous projects at Noroff we all felt that Loading times were not really an issue we had encountered. Though we strive for good performance, it is not crucial for an MVP application to have optimal loading times. | ⚡ |
 | PRF-02 | Error Messages | As we are the only ones using the application with access to developer tools we also did not anticipate Error Messages to the end-user to be a crucial moment in the development process | ✔️ |
+| DOC-04 | Requirement Specification | We've added Requirement Specification document where we will track our current progress status on each requirement (besides Github Issues). As it is an addition it is not included in the MVP. | ⚡ |
+| DOC-05 | Design Document | Similarly to Requirements Specification we've added Design Documentation as a requirement. And as this is also an addition to the requirements it is not included in MVP. | ⚡ |
 
 Excluded requirements
 | Identifier | Requirement | Status | 
