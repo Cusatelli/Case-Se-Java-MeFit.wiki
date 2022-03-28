@@ -9,7 +9,11 @@ A detailed instruction on how to authenticate yourself to get access to certain 
 
 <hr/>
 
-### Create Account
+## User
+Since an Admin is also a Contributor and User these steps apply to creating an Admin profile account as well. Similarily, a Contributor is also a User, but not an Admin.
+
+### 🔒 Account Setup
+#### Create Account
 **Prerequisites**
 1. Not logged in as a user.
 2. Not registered on the platform.
@@ -60,7 +64,7 @@ Confirm Password
 
 <hr/>
 
-### Login to Account
+#### Login to Account
 **Prerequisites**
 1. Not logged in as a user.
 2. Registered on the platform.
@@ -89,7 +93,7 @@ Password
 
 <hr/>
 
-### Fill in your information
+#### Fill in your information
 **Prerequisites**
 1. Logged in as a registered user.
 
@@ -135,9 +139,35 @@ Country
 
 <hr/>
 
-### Register to a Program
+### 🔍 View
+#### View existing Exercises
 **Prerequisites**
-1. Logged in as a registered user.
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
+2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/exercise).
+
+#### View existing Workout
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
+2. Click [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/workout).
+
+#### View existing Program
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
+2. Click [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/program).
+
+### Register
+#### Register to a Program
+**Prerequisites**
+1. Logged in as a registered User.
 
 **Steps**  
 1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard)
@@ -147,12 +177,16 @@ Country
 
 <hr/>
 
-### Register a new Exercise
+## Contributor
+Previous steps in [User](#user) applies to a Contributor as well.
+
+### 🔨 Create
+#### Create a new Exercise
 **Prerequisites**
 1. Contributor access  
    (admin has contributor access!).
 
-**Steps**   
+**Steps**  
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
 2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise), you will now see `Manage exercises`.
 2. Click `+` under the title to add a new exercise.
@@ -210,7 +244,7 @@ Video Link
 
 <hr/>
 
-### Register a new Workout
+#### Create a new Workout
 **Prerequisites**
 1. Contributor access  
    (admin has contributor access!).
@@ -255,7 +289,7 @@ Selected Exercises
 
 <hr/>
 
-### Register a new Program
+#### Create a new Program
 **Prerequisites**
 1. Contributor access  
    (admin has contributor access!).
@@ -297,6 +331,16 @@ Selected Workouts
 <hr/>
 
 **Note**: The recomended workflow is as follows: Create Exercises -> Workouts -> Program
+
+### 🚧 Edit
+#### Edit Exercise
+#### Edit Workout
+#### Edit Program
+
+## Admin
+Currently Admin does not have any special privelages above Contributor status.
+
+<hr/>
 
 <!-- 
 #### Token
