@@ -188,7 +188,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 |  |
 | <h3>Security</h3> |
 |  |
-| SEC-01: User Authentication | ⚡ | [#39](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/39) |
+| SEC-01: User Authentication | ✔️ | [#39](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/39) |
 | SEC-02: Input Sanitation | ❌ | [#68](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/68) |
 | SEC-03: Credential Storage | ❌ | [#69](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/69) |
 | SEC-04: HTTPS | ❌ | [#70](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/70) |
