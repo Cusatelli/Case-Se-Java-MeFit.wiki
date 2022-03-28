@@ -154,7 +154,7 @@ Country
 
 **Steps**   
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
-2. Click `Exercises`, you will now see `Manage exercises`.
+2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise), you will now see `Manage exercises`.
 2. Click `+` under the title to add a new exercise.
 3. Fill in the Create Exercise form:
    1. Name
@@ -163,7 +163,7 @@ Country
    4. Image url
    5. Video Link
 4. Click `Save` to create your new Exercise.
-5. You can now see the newly created Exercise in [Exercises](http://localhost:3000/contributor/exercise)
+5. You can now see the newly created Exercise in [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise)
 
 **Example**  
 ```bash 
@@ -217,7 +217,7 @@ Video Link
 
 **Steps**  
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
-2. Click `Workouts`, you will now see `Manage workouts`.
+2. Click [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout), you will now see `Manage workouts`.
 2. Click `+` under the title to add a new workout.
 3. Fill in the Create Workout form:
    1. Name
@@ -226,7 +226,7 @@ Video Link
    4. For each exercise add the number of repetitions you wish to do for each set.
    5. Add as many exercises as you want.
 4. Click `Save` to create your workout.
-5. You can now see the newly created Workout in [Workouts](http://localhost:3000/contributor/workout)
+5. You can now see the newly created Workout in [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout)
 
 **Example**  
 ```bash 
@@ -262,14 +262,14 @@ Selected Exercises
 
 **Steps**  
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
-2. Click `Programs`, you will now see `Manage programs`.
+2. Click [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/program), you will now see `Manage programs`.
 2. Click `+` under the title to add a new program.
 3. Fill in the Create Program form:
    1. Name
    2. Category
    3. Select workouts from the list of available workouts (Add as many as you wish).
 4. Click `Save` to create your program.
-5. You can now see the newly created Program in [Programs](http://localhost:3000/contributor/program)
+5. You can now see the newly created Program in [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/program)
 
 
 **Example**
