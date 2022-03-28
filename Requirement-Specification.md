@@ -148,7 +148,7 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 ## MVP
 Most Viable Product
 | Identifier | Requirement | Status |
-| :--------- | :---------- | :----: | 
+| :--------- | :---------- | :----: |
 | FE-01 | Login | ✔️ |
 | FE-02 | Create Application Frame | ✔️ |
 | FE-03 | Create Goal Dashboard | ✔️ |
@@ -159,12 +159,6 @@ Most Viable Product
 | FE-09 | Add & Edit Workout/s | ✔️ |
 | FE-10 | Add & Edit Exercise/s | ✔️ |
 | FE-11 | User Profile | ✔️ |
-| DOC-01 | User Manual | ⚡ |
-| DOC-02 | API Documentation | ⚡ |
-| DOC-03 | README.md | ⚡ |
-| DOC-04 | Requirement Specification | ⚡ |
-| DOC-05 | Design Document | ⚡ |
-| API-02 | Login | ✔️ |
 | API-03 | User | ✔️ |
 | API-04 | Profile | ✔️ |
 | API-05 | Goal | ✔️ |
@@ -173,6 +167,34 @@ Most Viable Product
 | API-08 | Default Application Responses | ✔️ |
 | SEC-01 | User Authentication | ✔️ |
 | DB-02 | Backups | ✔️ |
+| DOC-01 | User Manual | ⚡ |
+| DOC-02 | API Documentation | ⚡ |
+| DOC-03 | README.md | ⚡ |
+| DOC-04 | Requirement Specification | ⚡ |
+| DOC-05 | Design Document | ⚡ |
+| MISC-01 | Deliverables | ⚡ |
+| MISC-02 | Presentation | ⚡ |
+
+### Reasoning behind this MVP
+During our discussion we decided that even though we considered certain requirements essential for a production build, that they were not essential for a mock / demo presentation. This is why we have dropped a few features which may sound questionable. We will go into further detail below.
+
+Starting in order of `MeFit Case` requirements:  
+
+| Identifier | Requirement | Reasoning | Status | 
+| :--------- | :---------- | :-------- | :----: |
+| FE-04 | View / Set Goals | Having goals is important to complete a difficult or monotone task, however, in the grand scheme of our application it does not make sense to focus on an aspect which can be demonstrated elsewhere in the application. We would like to implement Goals at a later date, however, they are not essential to make the application work as intended. | ❌ |
+| API-01 | No Query Parameters | We anticipate that we will complete this requirement per automatically, however, we do not consider this something that we should put energy into as by using Hibernate in Springboot with Repository Design Pattern allows us to modify our endpoints quite freely. | ⚡ |
+| API-02 | Login | As we decided in our planning phase that we were going to implement KeyCloak Services to handle our authentication we did not need to handle authentication in our back-end. | ❌ |
+| DB-03 | Database Design | By inspecting the MeFit Case document we decided that with only a few minor alterations we can get an MVP out in time without needing to redesign the whole database design. | ❌ |
+| SEC-02 | Input Sanitation | Since we are using Hibernate, Springboot & Spring Security with KeyCloak we are quite confident that our database will be secure enough during our mock & final case presentation to Noroff & Experis Academy. Input Sanitation is an important step before production, so we would like to spend time on proper input sanitation if we have time. | ❌ |
+| SEC-03 | Credential Storage | Since we are using KeyCloak this step is handled for us by their services. Any user related authentication is stored on their services behind a string ID which we will encrypt in our database. | ❌ |
+| SEC-04 | HTTPS | HTTP Security is important, however, due to timeconstraints and limited knowledge on how to work with CORS and HTTPS overall we decided that server communication could also allow HTTP. We would however work towards only allowing HTTPS eventually. | ⚡ |
+| PRF-01 | Loading Time | During our previous projects at Noroff we all felt that Loading times were not really an issue we had encountered. Though we strive for good performance, it is not crucial for an MVP application to have optimal loading times. | ⚡ |
+| PRF-02 | Error Messages | As we are the only ones using the application with access to developer tools we also did not anticipate Error Messages to the end-user to be a crucial moment in the development process | ✔️ |
+
+Excluded requirements
+| Identifier | Requirement | Status | 
+| :--------- | :---------- | :----: |
 
 ## Validation of Requirements
 | Icon | Description |
@@ -211,9 +233,9 @@ Most Viable Product
 |  |
 | <h3>Database</h3> |
 |  |
-| DB-01: Complete Storage Solution | ⚡ |  |
+| DB-01: Complete Storage Solution | ✔️ | |
 | DB-02: Backups | ✔️ | |
-| DB-03: Database Design | ⚡ | |
+| DB-03: Database Design | ❌ | |
 |  |
 | <h3>Security</h3> |
 |  |
@@ -234,3 +256,8 @@ Most Viable Product
 | DOC-03: README.md | ⚡ | [#15](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/15) |
 | DOC-04: Requirements Specification | ⚡ | [#64](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/64) |
 | DOC-05: Design Document | ⚡ | [#66](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/66) |
+|  |
+| <h3>Misc</h3> |
+|  |
+| MISC-01: Deliverables | ⚡ | |
+| MISC-02: Presentation | ⚡ | |
