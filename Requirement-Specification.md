@@ -157,7 +157,7 @@ Most Viable Product
 | :--------- | :---------- | :----: |
 | FE-01 | Login | ✔️ |
 | FE-02 | Create Application Frame | ✔️ |
-| FE-03 | Create Goal Dashboard | ✔️ |
+| FE-03 | Create Goal Dashboard | ⚡ |
 | FE-05 | View Program/s | ✔️ |
 | FE-06 | View Workout/s | ✔️ |
 | FE-07 | View Exercise/s | ✔️ |
@@ -216,7 +216,7 @@ Excluded requirements
 |  |
 | FE-01: Login | ⚡ | [#23](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/23), [#24](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/24), |
 | FE-02: Application Frame | ✔️ | [#7](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/7) |
-| FE-03: Goal Dashboard | ✔️ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8) |
+| FE-03: Goal Dashboard | ⚡ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8) |
 | FE-04: View or Set Goals | ⚡ | [#8](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/8), [#9](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/9), [#10](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/10), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#11](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/11), [#12](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/12) |
 | FE-05: View Program/s | ✔️ | [#13](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/13) |
 | FE-06: View Workout/s | ✔️ | [#20](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/20) |
