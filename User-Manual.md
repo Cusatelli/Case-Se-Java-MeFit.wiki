@@ -512,6 +512,43 @@ Squats ( 3 reps)
 ```
 
 #### Edit Program
+**Prerequisites**  
+1. Contributor access  
+(admin has contributor access!).
+
+**Steps**  
+1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
+2. Click [`Program`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/program), you will now see `Manage programs`.
+3. Click `Edit` next to the programs you want to edit.
+4. Fill in the Edit Program form:
+   1. Name
+   2. Category
+   3. Select workouts
+5. Click `Save` to edit your program.
+6. You can now see the newly edited Program in [`Program`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/program)
+
+**Example**
+Name
+```bash
+Squats
+```
+Category
+```bash
+Muscle building
+```
+Selected workouts
+```bash
+Squats      5 squats
+Strength    10 squats
+```
+Available workouts
+```
+Dumbbell    1342 Dumbbell side bend  
+Side bend   1234 Dumbell side bend
+
+Dumbbell    1342 Dumbbell side bend  
+Side bend   1234 Dumbell side bend
+```
 
 ## Admin
 Currently Admin does not have any special privelages above Contributor status.
