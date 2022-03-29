@@ -425,8 +425,47 @@ Abdominal
 
 **Note**: The recomended workflow is as follows: Create Exercises -> Workouts -> Program
 
-### 🚧 Edit
+### 🚧 Edit### 🚧 Edit
+1. Contributor access  
+(admin has contributor access!).
+
 #### Edit Exercise
+**Prerequisites**
+**Steps**
+1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
+2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise), you will now see `Manage exercises`.
+3. Click `Edit` next to the exercise you want to edit.
+4. Fill in the Edit Exercise form:
+   1. Name
+   2. Targeted muscle Group
+   3. Description
+   4. Image url
+   5. Video Link
+5. Click `Save` to edit your exercise.
+6. You can now see the newly edited Exercise in [`Exercise`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise)
+
+**Example**  
+Name
+```bash
+Squats
+```
+Targeted Muscle Group
+```bash
+Glutes, Hamstrings, Quadriceps,Adductors, Calves, Core
+```
+Description
+```bash
+Squats are a functional exercise that benefit your joint and muscle health, as well as your posture
+```
+Image url
+```bash
+https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/rw-april-jess-squat-1589233072.jpg?crop=0.667xw:1.00xh;0.148xw,0&resize=980:*
+```
+Video Link
+```bash
+https://youtu.be/aclHkVaku9U
+```
+
 #### Edit Workout
 #### Edit Program
 
