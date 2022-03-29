@@ -467,6 +467,40 @@ https://youtu.be/aclHkVaku9U
 ```
 
 #### Edit Workout
+**Prerequisites**
+1. Contributor access  
+(admin has contributor access!).
+
+**Steps**
+1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
+2. Click [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout), you will now see `Manage workouts`.
+3. Click `Edit` next to the workout you want to edit.
+4. Fill in the Edit Workout form:
+   1. Name
+   2. Type
+   3. Selected Exercises
+   4. Add Exercises
+5. Click `Save` to edit your workout.
+6. You can now see the newly edited Exercise in [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout)
+
+**Example**  
+Name
+```bash
+Squats Deluxe
+```
+Type
+```bash
+Strength
+```
+Selected Exercises
+```bash
+Squats (15 reps)
+Squats (10 reps)
+Squats ( 7 reps)
+Squats ( 5 reps)
+Squats ( 3 reps)
+```
+
 #### Edit Program
 
 ## Admin
