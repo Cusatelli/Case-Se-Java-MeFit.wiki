@@ -182,6 +182,41 @@ Disabilities
 1. Click on your name, i.e `John Doe`.
 2. Click `Edit profile`.
 4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
+5. Click `Personal Info`.
+6. Edit the details you wish to change.
+   1. Email
+   2. First name
+   3. Last name
+7. Click save to verify.
+
+**Example**  
+```bash
+Username <--- Can not be changed
+┌──────────────────────┐
+│ johndoe              │
+└──────────────────────┘
+Email
+┌──────────────────────┐
+│ johndoe@email.com    │
+└──────────────────────┘
+First name
+┌──────────────────────┐
+│ John                 │
+└──────────────────────┘
+Last name
+┌──────────────────────┐
+│ Doe                  │
+└──────────────────────┘
+```
+
+#### Edit account password
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Click on your name, i.e `John Doe`.
+2. Click `Edit profile`.
+4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
 5. Click `Signing in` to change password.
 6. Click `Update` in Password.
 7. Verify that it is you by entering your login credentials again.
@@ -213,6 +248,36 @@ New Password
 Confirm password
 ┌──────────────────────┐
 │ SuperSecretPassword2 │
+└──────────────────────┘
+```
+
+#### Delete account
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Click on your name, i.e `John Doe`.
+2. Click `Edit profile`.
+4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
+5. Click `Personal Info`.
+6. Click `Delete Account`.
+7. Confirm by clicking `Delete`.
+8. Verify your identity.
+   1. Username or email
+   2. Password
+   3. `Confirm`
+9. Click `Confirm deletion` to delete or `Cancel` to cancel.
+
+**Example**  
+```bash
+# Verify your identity
+Username or email
+┌──────────────────────┐
+│ johndoe              │
+└──────────────────────┘
+Password
+┌──────────────────────┐
+│ 123Password          │
 └──────────────────────┘
 ```
 
