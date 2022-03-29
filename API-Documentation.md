@@ -18,94 +18,151 @@ Login to get access to the API with your token-key [here]().
 For a more detailed and always up to date version of the endpoints please refer to our [Swagger OpenAPI Documentation](http://case-se-java-mefit.herokuapp.com/swagger-ui/index.html)
 ### Address
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/address
 ```
+
 #### By ID
-replace `{id}` with your numerical id value
+replace `{id}` with your numerical id value.  
+Header method: `GET`
 ```
 http://case-se-java-mefit.herokuapp.com/api/address/{id}
 ```
 
 ### Exercise
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/exercise
 ```
+
 #### By ID
-replace `{id}` with your numerical id value
+replace `{id}` with your numerical id value.  
+Header method: `GET`
 ```
 http://case-se-java-mefit.herokuapp.com/api/exercise/{id}
 ```
 
 ### Goal
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/goal
 ```
+
 #### By ID
-replace `{id}` with your numerical id value
+replace `{id}` with your numerical id value.  
+Header method: `GET`
 ```
 http://case-se-java-mefit.herokuapp.com/api/goal/{id}
 ```
 
 ### Profile
 #### Get all Profiles
+Header method: `GET`
 ```
 http://case-se-java-mefit.herokuapp.com/api/profile
 ```
+
 #### Get Profile By Id
-replace `{id}` with your numerical id value
+Replace `{id}` with your numerical id value.  
+Header method: `GET`
 ```
 http://case-se-java-mefit.herokuapp.com/api/profile/{id}
 ```
-#### Update Profile data
-replace `{id}` with your numerical id value & `{data}` with your object type i.e Exercise, Program etc.
 
+#### Update Profile data
+Replace `{id}` with your numerical id value & `{data}` with your object type i.e Exercise, Program etc.  
+Header method: `PATCH`
 ```
 http://case-se-java-mefit.herokuapp.com/api/profile/{id}/{data}
 ```
 
+#### Update Workouts relations in Profile
+Replace `{id}` with your numerical id value.  
+Body takes a list of Workouts.  
+Header method: `PATCH`  
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{id}/workouts
+```
+
+#### Update Programs relations in Profile
+Replace `{id}` with your numerical id value.  
+Body takes a list of Programs.  
+Header method: `PATCH`  
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{id}/programs
+```
+
+#### Delete a Workout relation in Profile
+Replace `{id}` with your numerical id value.  
+Header method: `DELETE`  
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{profile_id}/workout/{workout_id}
+```
+
+#### Delete a Program relation in Profile
+Replace `{id}` with your numerical id value.  
+Header method: `DELETE`  
+```
+http://case-se-java-mefit.herokuapp.com/api/profile/{profile_id}/program/{program_id}
+```
+
 ### Program
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/program
 ```
+
 #### By ID
-replace `{id}` with your numerical id value
+Replace `{id}` with your numerical id value.  
+Header method: `GET | PATCH | DELETE`
 ```
 http://case-se-java-mefit.herokuapp.com/api/program/{id}
 ```
 
 ### Set
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/set
 ```
+
 #### By ID
-replace `{id}` with your numerical id value
+Replace `{id}` with your numerical id value.  
+Header method: `GET | PATCH | DELETE`
 ```
 http://case-se-java-mefit.herokuapp.com/api/set/{id}
 ```
 
 ### User
 #### General
+Replace `{id}` with your string id value (KeyCloak).  
+Header method: `GET | POST | PATCH | DELETE`
+```
+http://case-se-java-mefit.herokuapp.com/api/user/{id}
+```
 ```
 http://case-se-java-mefit.herokuapp.com/api/user
 ```
-#### By ID
-replace `{id}` with your string id value (KeyCloak)
+
+#### Get all
+Header method: `GET`
 ```
-http://case-se-java-mefit.herokuapp.com/api/user/{id}
+http://case-se-java-mefit.herokuapp.com/api/user
 ```
 
 ### Workout
 #### General
+Header method: `GET | POST`
 ```
 http://case-se-java-mefit.herokuapp.com/api/workout
 ```
 #### By ID
-replace `{id}` with your numerical id value
+Replace `{id}` with your numerical id value.  
+Header method: `GET | PATCH | DELETE`
 ```
 http://case-se-java-mefit.herokuapp.com/api/workout/{id}
 ```
