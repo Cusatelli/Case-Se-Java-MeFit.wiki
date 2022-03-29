@@ -35,31 +35,29 @@ Since an Admin is also a Contributor and User these steps apply to creating an A
 8. You will now be redirected to the Dashboard already logged in to your account.
 
 **Example**
-```bash
 First name
-┌──────────────────────┐
-│ John                 │
-└──────────────────────┘
+```bash
+John
+```
 Last name
-┌──────────────────────┐
-│ Doe                  │
-└──────────────────────┘
+```bash
+Doe
+```
 Email
-┌──────────────────────┐
-│ johndoe@email.com    │
-└──────────────────────┘
+```bash
+johndoe@email.com
+```
 Username
-┌──────────────────────┐
-│ johndoe              │
-└──────────────────────┘
+```bash
+johndoe
+```
 Password
-┌──────────────────────┐
-│ 123Password          │
-└──────────────────────┘
+```bash
+123Password
+```
 Confirm Password
-┌──────────────────────┐
-│ 123Password          │
-└──────────────────────┘
+```bash
+123Password
 ```
 
 <hr/>
@@ -80,15 +78,13 @@ Confirm Password
 8. You will now be redirected to the Dashboard logged in to your account.
 
 **Example**
-```bash
 Username or email
-┌──────────────────────┐
-│ johndoe              │
-└──────────────────────┘
+```bash
+johndoe
+```
 Password
-┌──────────────────────┐
-│ 123Password          │
-└──────────────────────┘
+```bash
+123Password
 ```
 
 <hr/>
@@ -110,31 +106,29 @@ Password
 4. Click `Save` to update your information.
 
 **Example**
-```
 Address Line 1
-┌──────────────────────┐
-│ Tongass Ave          │
-└──────────────────────┘
+```bash
+Tongass Ave
+```
 Address Line 2
-┌──────────────────────┐
-│ 2417                 │
-└──────────────────────┘
+```bash
+2417
+```
 Address Line 3
-┌──────────────────────┐
-│ #111                 │
-└──────────────────────┘
+```
+#111
+```
 Postal Code
-┌──────────────────────┐
-│ 99901                │
-└──────────────────────┘
+```bash
+99901
+```
 City
-┌──────────────────────┐
-│ Ketchikan            │
-└──────────────────────┘
+```bash
+Ketchikan
+```
 Country
-┌──────────────────────┐
-│ USA                  │
-└──────────────────────┘
+```bash
+USA
 ```
 
 <hr/>
@@ -154,24 +148,21 @@ Country
 6. Click `Submit Query`.
 
 **Example**
-```bash
 Weight (in kg)
-┌──────────────────────┐
-│ 80                   │
-└──────────────────────┘
+```bash
+80
+```
 Height (in meters)
-┌──────────────────────┐
-│ 1.87                 │
-└──────────────────────┘
+```bash
+1.87
+```
 Medical Condition
-┌──────────────────────┐
-│ Arthritis, High BP   │
-└──────────────────────┘
+```bash
+Arthritis, High BP
+```
 Disabilities
-┌──────────────────────┐
-│ No thumbs, Crooked   |
-| Feet                 │
-└──────────────────────┘
+```bash
+No thumbs, Crooked Feet
 ```
 
 #### Edit account details
@@ -190,23 +181,21 @@ Disabilities
 7. Click save to verify.
 
 **Example**  
+Username <--- *can not be changed*
 ```bash
-Username <--- Can not be changed
-┌──────────────────────┐
-│ johndoe              │
-└──────────────────────┘
+johndoe
+```
 Email
-┌──────────────────────┐
-│ johndoe@email.com    │
-└──────────────────────┘
+```bash
+johndoe@email.com
+```
 First name
-┌──────────────────────┐
-│ John                 │
-└──────────────────────┘
+```bash
+John
+```
 Last name
-┌──────────────────────┐
-│ Doe                  │
-└──────────────────────┘
+```bash
+Doe
 ```
 
 #### Edit account password
@@ -228,27 +217,26 @@ Last name
 9. Submit
 
 **Example**  
-```bash
 # Verify your identity
+
+*Verify your identity*  
 Username or email
-┌──────────────────────┐
-│ johndoe              │
-└──────────────────────┘
-Password
-┌──────────────────────┐
-│ 123Password          │
-└──────────────────────┘
-```
 ```bash
-# Update Password
+johndoe
+```
+Password
+```bash
+123Password
+```
+
+*Update password*  
 New Password
-┌──────────────────────┐
-│ SuperSecretPassword2 │
-└──────────────────────┘
+```bash
+SuperSecretPassword2
+```
 Confirm password
-┌──────────────────────┐
-│ SuperSecretPassword2 │
-└──────────────────────┘
+```bash
+SuperSecretPassword2
 ```
 
 #### Delete account
@@ -269,16 +257,14 @@ Confirm password
 9. Click `Confirm deletion` to delete or `Cancel` to cancel.
 
 **Example**  
-```bash
 # Verify your identity
 Username or email
-┌──────────────────────┐
-│ johndoe              │
-└──────────────────────┘
+```bash
+johndoe
+```
 Password
-┌──────────────────────┐
-│ 123Password          │
-└──────────────────────┘
+```bash
+123Password
 ```
 
 ### 🔍 View
@@ -342,46 +328,25 @@ Previous steps in [User](#user) applies to a Contributor as well.
 5. You can now see the newly created Exercise in [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise)
 
 **Example**  
-```bash 
 Name
-┌──────────────────────┐
-│ Push Ups             │
-└──────────────────────┘
+```bash
+Push Ups
+```
 Targeted Muscle Group
-┌──────────────────────┐
-│ Chest, Shoulder,     │
-│ Core, Back, Legs,    │
-│ Arms                 │
-└──────────────────────┘
+```bash
+Chest, Shoulder, Core, Back, Legs, Arms
+```
 Description
-┌──────────────────────┐
-│ The abdominal        │
-│ muscles used to hold │
-│ the body rigid       │
-│ during the push-up   │
-│ are the rectus       │
-│ abdominis and the    │
-│ internal and         │
-│ external obliques.   │
-└──────────────────────┘
+```bash
+The abdominal muscles used to hold the body rigid during the push-up are the rectus abdominis and the internal and external obliques.
+```
 Image URL
-┌──────────────────────┐
-│ https://external-    │
-│ content.duckduckgo.  │
-│ com/iu/?u=https%3A%2 │
-│ F%2Fstatic2.theriche │
-│ stimages.com%2Fword  │
-│ press%2Fwp-content%2 │
-│ Fuploads%2F2019%2F02 │
-│ %2FPush-Up.jpg&f=1&n │
-│ ofb=1                │
-└──────────────────────┘
+```bash
+https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic2.therichestimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2019%2F02%2FPush-Up.jpg&f=1&nofb=1
+```
 Video Link
-┌──────────────────────┐
-│ https://www.youtube. │
-│ com/watch?v=eFOSh8vp │
-│ d6I                  │
-└──────────────────────┘
+```bash
+https://www.youtube.com/watch?v=eFOSh8vpd6I
 ```
 
 <hr/>
@@ -405,28 +370,20 @@ Video Link
 5. You can now see the newly created Workout in [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout)
 
 **Example**  
-```bash 
 Name
-┌──────────────────────┐
-│ Bodybuilding         │
-└──────────────────────┘
+```bash
+Bodybuilding
+```
 Type
-┌──────────────────────┐
-│ Strength             │
-└──────────────────────┘
+```bash
+Strength
+```
 Selected Exercises
-┌──────────────────────┐
-│ Squats  (10 reps)    │
-└──────────────────────┘
-┌──────────────────────┐
-│ Squats  (5 reps)     │
-└──────────────────────┘
-┌──────────────────────┐
-│ Squats  (3 reps)     │
-└──────────────────────┘
-┌──────────────────────┐
-│ Push-Up (20 reps)    │
-└──────────────────────┘
+```bash
+Squates (10 reps)
+Squates ( 5 reps)
+Squates ( 3 reps)
+Push-Up (20 reps)
 ```
 
 <hr/>
@@ -449,25 +406,19 @@ Selected Exercises
 
 
 **Example**
-```bash 
 Name
-┌──────────────────────┐
-│ Bodybuilders Dream   │
-└──────────────────────┘
+```bash
+Bodybuilders Dream
+```
 Category
-┌──────────────────────┐
-│ Strength             │
-└──────────────────────┘
+```bash
+Strength
+```
 Selected Workouts
-┌──────────────────────┐
-│ Bodybuilding         │
-└──────────────────────┘
-┌──────────────────────┐
-│ Legs                 │
-└──────────────────────┘
-┌──────────────────────┐
-│ Abdominal            │
-└──────────────────────┘
+```bash
+Bodybuilding
+Legs
+Abdominal
 ```
 
 <hr/>
