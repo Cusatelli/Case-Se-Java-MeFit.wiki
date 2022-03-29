@@ -426,11 +426,11 @@ Abdominal
 **Note**: The recomended workflow is as follows: Create Exercises -> Workouts -> Program
 
 ### 🚧 Edit
+#### Edit Exercise
+**Prerequisites**
 1. Contributor access  
 (admin has contributor access!).
 
-#### Edit Exercise
-**Prerequisites**
 **Steps**
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
 2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise), you will now see `Manage exercises`.
