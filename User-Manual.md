@@ -139,6 +139,83 @@ Country
 
 <hr/>
 
+#### Edit personal details
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Click on your name, i.e `John Doe`.
+2. Click `Edit profile`.
+3. Here you can edit your personal details, such as 
+   1. Weight
+   2. Height
+   3. Medical condition
+   4. Disabilities.
+6. Click `Submit Query`.
+
+**Example**
+```bash
+Weight (in kg)
+┌──────────────────────┐
+│ 80                   │
+└──────────────────────┘
+Height (in meters)
+┌──────────────────────┐
+│ 1.87                 │
+└──────────────────────┘
+Medical Condition
+┌──────────────────────┐
+│ Arthritis, High BP   │
+└──────────────────────┘
+Disabilities
+┌──────────────────────┐
+│ No thumbs, Crooked   |
+| Feet                 │
+└──────────────────────┘
+```
+
+#### Edit account details
+**Prerequisites**
+1. Logged in as a registered User, Contributor or Admin
+
+**Steps**
+1. Click on your name, i.e `John Doe`.
+2. Click `Edit profile`.
+4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
+5. Click `Signing in` to change password.
+6. Click `Update` in Password.
+7. Verify that it is you by entering your login credentials again.
+   1. Username or email
+   2. Password
+8. Update password.
+   1. New Password
+   2. Confirm password
+9. Submit
+
+**Example**  
+```bash
+# Verify your identity
+Username or email
+┌──────────────────────┐
+│ johndoe              │
+└──────────────────────┘
+Password
+┌──────────────────────┐
+│ 123Password          │
+└──────────────────────┘
+```
+```bash
+# Update Password
+New Password
+┌──────────────────────┐
+│ SuperSecretPassword2 │
+└──────────────────────┘
+Confirm password
+┌──────────────────────┐
+│ SuperSecretPassword2 │
+└──────────────────────┘
+```
+
 ### 🔍 View
 #### View existing Exercises
 **Prerequisites**
@@ -164,7 +241,7 @@ Country
 1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
 2. Click [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/program).
 
-### Register
+### 🏫 Register
 #### Register to a Program
 **Prerequisites**
 1. Logged in as a registered User.
