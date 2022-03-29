@@ -98,6 +98,9 @@ Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specificat
 #### DB-02: Backups
 We decided that we would use Heroku built in backup system as it will hold up to 5 concurrent backups at one time, giving us plenty of time to download each one locally in case of emergencies. Each backup is created in a 24h (daily) interval, meaning we can have a full work-week of backups in the cloud for free.
 
+#### DB-03: Database Design
+Even though the requirements specified that the database design schematic in Appendix A was not complete and needed to be redesigned we decided that it did not need any redesign & that if any additions were to be made they would follow the same pattern as described in Appendix A.
+
 ### Changes to Requirements
 #### API-02: Login
 ```json
