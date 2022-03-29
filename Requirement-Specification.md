@@ -95,6 +95,9 @@ There is not an official requirement specification document requirement because 
 #### DOC-05: Design Document
 Similarly to [DOC-04: Requirements Specification](doc-04-requirements-specification) there is a need for Design Documentation explaining certain decisions made along the way of the case study.
 
+#### DB-02: Backups
+We decided that we would use Heroku built in backup system as it will hold up to 5 concurrent backups at one time, giving us plenty of time to download each one locally in case of emergencies. Each backup is created in a 24h (daily) interval, meaning we can have a full work-week of backups in the cloud for free.
+
 ### Changes to Requirements
 #### API-02: Login
 ```json
