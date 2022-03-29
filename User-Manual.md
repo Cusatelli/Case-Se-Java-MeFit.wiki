@@ -425,7 +425,7 @@ Abdominal
 
 **Note**: The recomended workflow is as follows: Create Exercises -> Workouts -> Program
 
-### 🚧 Edit### 🚧 Edit
+### 🚧 Edit
 1. Contributor access  
 (admin has contributor access!).
 
