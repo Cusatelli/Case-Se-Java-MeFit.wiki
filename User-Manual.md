@@ -7,6 +7,18 @@ Additional information about the documentation.
 ### 🔑 Authentication
 A detailed instruction on how to authenticate yourself to get access to certain features of the MeFit application & how to set up your account.
 
+### 📁 Account Details
+A step by step guide on how to edit your personal & account details, such as password, email & username, as well as height, weight & conditions. This section also touches on how to delete your account from the system.
+
+### ⛹️ Registering to Program
+A detailed instruction on how to register as a User to multiple programs.
+
+### 🔨 Adding data
+Detailed step by step instructions on how to add programs, workouts & exercises as a Contributor & Admin.
+
+### 🚧 Editing data
+Detailed step by step instructions on how to edit programs, workout & exercises as a Contributor & Admin.
+
 <hr/>
 
 ## User
@@ -14,7 +26,7 @@ Since an Admin is also a Contributor and User these steps apply to creating an A
 
 ### 🔒 Account Setup
 #### Create Account
-**Prerequisites**
+**Prerequisites**  
 1. Not logged in as a user.
 2. Not registered on the platform.
 
@@ -34,7 +46,7 @@ Since an Admin is also a Contributor and User these steps apply to creating an A
 7. Click `Register`
 8. You will now be redirected to the Dashboard already logged in to your account.
 
-**Example**
+**Example**  
 First name
 ```bash
 John
@@ -63,7 +75,7 @@ Confirm Password
 <hr/>
 
 #### Login to Account
-**Prerequisites**
+**Prerequisites**  
 1. Not logged in as a user.
 2. Registered on the platform.
 
@@ -77,7 +89,7 @@ Confirm Password
 7. Click `Sign In`
 8. You will now be redirected to the Dashboard logged in to your account.
 
-**Example**
+**Example**  
 Username or email
 ```bash
 johndoe
@@ -90,7 +102,7 @@ Password
 <hr/>
 
 #### Fill in your information
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered user.
 
 **Steps**  
@@ -105,7 +117,7 @@ Password
    6. Country
 4. Click `Save` to update your information.
 
-**Example**
+**Example**  
 Address Line 1
 ```bash
 Tongass Ave
@@ -134,10 +146,10 @@ USA
 <hr/>
 
 #### Edit personal details
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Click on your name, i.e `John Doe`.
 2. Click `Edit profile`.
 3. Here you can edit your personal details, such as 
@@ -147,7 +159,7 @@ USA
    4. Disabilities.
 6. Click `Submit Query`.
 
-**Example**
+**Example**  
 Weight (in kg)
 ```bash
 80
@@ -166,10 +178,10 @@ No thumbs, Crooked Feet
 ```
 
 #### Edit account details
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Click on your name, i.e `John Doe`.
 2. Click `Edit profile`.
 4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
@@ -199,10 +211,10 @@ Doe
 ```
 
 #### Edit account password
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Click on your name, i.e `John Doe`.
 2. Click `Edit profile`.
 4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
@@ -217,8 +229,6 @@ Doe
 9. Submit
 
 **Example**  
-# Verify your identity
-
 *Verify your identity*  
 Username or email
 ```bash
@@ -240,10 +250,10 @@ SuperSecretPassword2
 ```
 
 #### Delete account
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Click on your name, i.e `John Doe`.
 2. Click `Edit profile`.
 4. You can edit your account details by clicking `Edit account`. You will be redirected to KeyCloak Account page.
@@ -269,32 +279,32 @@ Password
 
 ### 🔍 View
 #### View existing Exercises
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
 2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/exercise).
 
 #### View existing Workout
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
 2. Click [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/workout).
 
 #### View existing Program
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User, Contributor or Admin
 
-**Steps**
+**Steps**  
 1. Go to [`Dashboard`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard).
 2. Click [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/dashboard/program).
 
 ### 🏫 Register
 #### Register to a Program
-**Prerequisites**
+**Prerequisites**  
 1. Logged in as a registered User.
 
 **Steps**  
@@ -310,7 +320,7 @@ Previous steps in [User](#user) applies to a Contributor as well.
 
 ### 🔨 Create
 #### Create a new Exercise
-**Prerequisites**
+**Prerequisites**  
 1. Contributor access  
    (admin has contributor access!).
 
@@ -352,7 +362,7 @@ https://www.youtube.com/watch?v=eFOSh8vpd6I
 <hr/>
 
 #### Create a new Workout
-**Prerequisites**
+**Prerequisites**  
 1. Contributor access  
    (admin has contributor access!).
 
@@ -389,7 +399,7 @@ Push-Up (20 reps)
 <hr/>
 
 #### Create a new Program
-**Prerequisites**
+**Prerequisites**  
 1. Contributor access  
    (admin has contributor access!).
 
@@ -405,7 +415,7 @@ Push-Up (20 reps)
 5. You can now see the newly created Program in [`Programs`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/program)
 
 
-**Example**
+**Example**  
 Name
 ```bash
 Bodybuilders Dream
@@ -427,11 +437,11 @@ Abdominal
 
 ### 🚧 Edit
 #### Edit Exercise
-**Prerequisites**
+**Prerequisites**  
 1. Contributor access  
 (admin has contributor access!).
 
-**Steps**
+**Steps**  
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
 2. Click [`Exercises`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/exercise), you will now see `Manage exercises`.
 3. Click `Edit` next to the exercise you want to edit.
@@ -467,11 +477,11 @@ https://youtu.be/aclHkVaku9U
 ```
 
 #### Edit Workout
-**Prerequisites**
+**Prerequisites**  
 1. Contributor access  
 (admin has contributor access!).
 
-**Steps**
+**Steps**  
 1. Go to [`Contributor Area`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/)
 2. Click [`Workouts`](https://java-se-mefit-frontend-develop.herokuapp.com/contributor/workout), you will now see `Manage workouts`.
 3. Click `Edit` next to the workout you want to edit.
