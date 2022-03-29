@@ -167,7 +167,7 @@ Most Viable Product
 | API-08 | Default Application Responses | ✔️ |
 | SEC-01 | User Authentication | ✔️ |
 | DB-02 | Backups | ✔️ |
-| DOC-01 | User Manual | ⚡ |
+| DOC-01 | User Manual | ✔️ |
 | DOC-02 | API Documentation | ⚡ |
 | DOC-03 | README.md | ⚡ |
 | MISC-01 | Deliverables | ⚡ |
@@ -251,7 +251,7 @@ Excluded requirements
 |  |
 | <h3>Documentation</h3> |
 |  |
-| DOC-01: User Manual | ⚡ | [#28](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/28) |
+| DOC-01: User Manual | ✔️ | [#28](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/28) |
 | DOC-02: API Documentation | ⚡ | [#19](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/19) |
 | DOC-03: README.md | ⚡ | [#15](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/15) |
 | DOC-04: Requirements Specification | ⚡ | [#64](https://github.com/Cusatelli/Case-Se-Java-MeFit/issues/64) |
