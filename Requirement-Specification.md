@@ -176,8 +176,8 @@ Most Viable Product
 | DOC-01 | User Manual | ✔️ |
 | DOC-02 | API Documentation | ✔️ |
 | DOC-03 | README.md | ✔️ |
-| MISC-01 | Deliverables | ⚡ |
-| MISC-02 | Presentation | ⚡ |
+| MISC-01 | Deliverables | ✔️ |
+| MISC-02 | Presentation | ✔️ |
 
 ### Reasoning behind this MVP
 During our discussion we decided that even though we considered certain requirements essential for a production build, that they were not essential for a mock / demo presentation. This is why we have dropped a few features which may sound questionable. We will go into further detail below.
@@ -265,5 +265,5 @@ Excluded requirements
 |  |
 | <h3>Misc</h3> |
 |  |
-| MISC-01: Deliverables | ⚡ | |
-| MISC-02: Presentation | ⚡ | |
+| MISC-01: Deliverables | ✔️ | |
+| MISC-02: Presentation | ✔️ | |
